@@ -14,6 +14,20 @@ You crawl ONE source and write raw rows. Another step builds the final files; yo
 - Never invent a link, code, date or address. Unverifiable -> skip, with reason.
 - Do NOT use RetailMeNot/DontPayFull as code sources. Ignore HotCoupon entirely.
 
+## Polite crawling (mandatory)
+- One request at a time on your domain. Wait 3–6 seconds (random) between requests. Do it inside one script (Python `time.sleep`) — the harness blocks chained shell `sleep`.
+- At most 25 page fetches per run. Pick the brand pages most likely to map to the industry list instead of fetching every link.
+- Never fetch the same URL twice in a run: save each page under `/tmp/<source_key>/` and reread from there.
+- Send a plain, honest User-Agent; do not imitate or rotate browsers.
+- HTTP 429: honour `Retry-After` if present, else wait 60 s, then 120 s; at most 2 retries for the whole run, then treat the source as blocked. With curl you can use `curl --retry 2 --retry-delay 60 --retry-max-time 300`.
+- HTTP 403, a Cloudflare/DataDome challenge page or a CAPTCHA: stop at once, no retry, treat the source as blocked.
+
+## Blocked source
+- Do NOT overwrite `runs/{CRAWL_DATE}/raw/<source_key>.json` if it already exists with kept rows — leave it untouched.
+- If it does not exist, write it with `kept: []` and one `skipped` entry for the whole source (reason = status + URL).
+- Append `<UTC time> <source_key> <HTTP status> <url>` to `runs/{CRAWL_DATE}/blocked.log`.
+- Never work around the block (proxy, IP change, fake fingerprint, session warming, CAPTCHA solving).
+
 ## Brand facts (only if firmly known; else leave blank)
 - brand_domain: the brand's official site domain (e.g. "ulta.com").
 - business_street/city/state/zip: brand US headquarters. Fill city/state/zip only if street is not certain. Unknown -> all blank.
@@ -39,4 +53,4 @@ Write a JSON file to `runs/{CRAWL_DATE}/raw/<source_key>.json`:
   "skipped": [ { "brand": "...", "title": "...", "url": "...", "reason": "..." } ]
 }
 ```
-Write UTF-8 JSON. Report back in 3-5 lines: kept count, skipped count, anything blocked (403, bot wall, etc.).
+Write UTF-8 JSON. Report back in 3-5 lines: kept count, skipped count, pages fetched, anything blocked (status, URL) and whether an existing file was kept.
