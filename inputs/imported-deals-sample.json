@@ -1,0 +1,105 @@
+[
+  {
+    "business": {
+      "name": "Example Nail Bar",
+      "street": "123 Main St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201"
+    },
+    "title": "20% off any gel manicure",
+    "description": "Walk-ins welcome. Cannot be combined with other offers.",
+    "availability": "Mon - Thu, 10:00 AM - 6:00 PM",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "code": "GEL20",
+    "industry": "nail",
+    "starts_at": "2026-12-09",
+    "ends_at": "2027-02-07",
+    "source_url": "https://www.example.com/deals/gel-manicure?utm_source=bot",
+    "source_name": "Example Deals",
+    "external_id": "ex-1001",
+    "fetched_at": "2026-12-09T03:09:51.921Z"
+  },
+  {
+    "business": {
+      "name": "Example Nail Bar",
+      "street": "123 Main St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201"
+    },
+    "title": "$10 off a full set",
+    "description": "Valid on full sets with any nail artist.",
+    "availability": "Mon - Sat, 9:30 AM - 7:00 PM",
+    "discount_type": "amount",
+    "discount_value": 10,
+    "ends_at": "2027-02-07",
+    "source_url": "https://www.example.com/deals/full-set",
+    "source_name": "Example Deals",
+    "external_id": "ex-1002",
+    "fetched_at": "2026-12-09T03:09:51.921Z"
+  },
+  {
+    "business": {
+      "name": "Example Nail Bar",
+      "street": "123 Main St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201"
+    },
+    "title": "Buy 1 pedicure, get 1 free",
+    "description": "Book both pedicures in the same visit.",
+    "availability": "Weekdays, 10:00 AM - 4:00 PM",
+    "discount_type": "text",
+    "discount_label": "Buy 1 get 1",
+    "industry": "spa",
+    "starts_at": "2026-12-09",
+    "ends_at": "2027-02-07",
+    "source_url": "https://www.example.com/deals/pedicure-bogo",
+    "source_name": "Example Deals",
+    "external_id": "ex-1003",
+    "fetched_at": "2026-12-09T03:09:51.921Z"
+  },
+  {
+    "business": {
+      "name": "Example Nail Bar",
+      "street": "123 Main St",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201"
+    },
+    "title": "Pay with crypto, 10% off",
+    "description": "Stacks with other offers. Not valid on gift card purchases.",
+    "availability": "Mon - Sat, 9:30 AM - 7:00 PM",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "code": "CRYPTO10",
+    "image_key": "deal-imports/images/202601/replace-with-the-key-from-the-image-upload",
+    "industry": "nail",
+    "starts_at": "2026-12-09",
+    "ends_at": "2027-02-07",
+    "source_url": "https://www.example.com/deals/crypto",
+    "source_name": "Example Deals",
+    "external_id": "ex-1004",
+    "fetched_at": "2026-12-09T03:09:51.921Z"
+  },
+  {
+    "business": {
+      "name": "Example Beauty Online",
+      "zip": "10001"
+    },
+    "title": "15% off sitewide",
+    "description": "Online orders only. One code per order.",
+    "discount_type": "percent",
+    "discount_value": 15,
+    "code": "SAVE15",
+    "industry": "cosmetic",
+    "starts_at": "2026-12-09",
+    "ends_at": "2027-02-07",
+    "source_url": "https://www.example.com/deals/beauty-online",
+    "source_name": "Example Deals",
+    "external_id": "ex-1005",
+    "fetched_at": "2026-12-09T03:09:51.921Z"
+  }
+]

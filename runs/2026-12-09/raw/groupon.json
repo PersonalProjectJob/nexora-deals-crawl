@@ -1,0 +1,9 @@
+{
+  "source_name": "Groupon Coupons",
+  "source_key": "groupon",
+  "crawled_at": "2026-12-09T04:28:33Z",
+  "kept": [],
+  "skipped": [
+    { "brand": "", "title": "(all)", "url": "https://www.groupon.com/coupons/", "reason": "HTTP 403 Forbidden via WebFetch on index and brand pages (/coupons/, /coupons, /coupons/ulta); bot wall not bypassed" }
+  ]
+}

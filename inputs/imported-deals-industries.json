@@ -1,0 +1,926 @@
+[
+  {
+    "code": "nail",
+    "name_en": "Nail salon",
+    "name_vi": "Nail",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "pedi",
+    "name_en": "Pedicure",
+    "name_vi": "Pedicure / chân",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "spa",
+    "name_en": "Spa & massage",
+    "name_vi": "Spa & Massage",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "lash",
+    "name_en": "Lashes & brows",
+    "name_vi": "Mi & chân mày",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "hair",
+    "name_en": "Hair salon",
+    "name_vi": "Tóc & salon",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "barber",
+    "name_en": "Barbershop",
+    "name_vi": "Barber / tóc nam",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "skin",
+    "name_en": "Skin & facial",
+    "name_vi": "Da & facial",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "pmu",
+    "name_en": "PMU & tattoo",
+    "name_vi": "Phun xăm / PMU / xăm",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "medspa",
+    "name_en": "Medspa & aesthetics",
+    "name_vi": "Thẩm mỹ y khoa",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "wax",
+    "name_en": "Waxing",
+    "name_vi": "Wax / tẩy lông",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "fitness",
+    "name_en": "Gym & fitness",
+    "name_vi": "Gym & thể hình",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "yoga",
+    "name_en": "Yoga & pilates",
+    "name_vi": "Yoga & pilates",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "diet",
+    "name_en": "Weight loss & nutrition",
+    "name_vi": "Giảm cân & dinh dưỡng",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "beauty_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Beauty & personal care",
+    "group_vi": "Làm đẹp & chăm sóc cá nhân"
+  },
+  {
+    "code": "food",
+    "name_en": "Restaurant",
+    "name_vi": "Nhà hàng / quán ăn",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "fastfood",
+    "name_en": "Fast food & sandwiches",
+    "name_vi": "Bánh mì / ăn nhanh",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "drink",
+    "name_en": "Coffee & bubble tea",
+    "name_vi": "Cà phê / trà sữa",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "bakery",
+    "name_en": "Bakery & desserts",
+    "name_vi": "Bánh / tiệc ngọt",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "hotpot",
+    "name_en": "Hotpot · BBQ · buffet",
+    "name_vi": "Lẩu · nướng · buffet",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "seafood",
+    "name_en": "Seafood",
+    "name_vi": "Hải sản",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "vegan",
+    "name_en": "Vegetarian & vegan",
+    "name_vi": "Chay",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "foodtruck",
+    "name_en": "Food truck",
+    "name_vi": "Food truck",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "bar",
+    "name_en": "Bar · pub · karaoke",
+    "name_vi": "Bar · pub · karaoke",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "banquet",
+    "name_en": "Wedding banquet hall",
+    "name_vi": "Nhà hàng tiệc cưới",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "catering",
+    "name_en": "Catering",
+    "name_vi": "Catering / đặt tiệc",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "homefood",
+    "name_en": "Home-cooked & online food",
+    "name_vi": "Đồ ăn nhà làm / online",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "food_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Food & drink",
+    "group_vi": "Ăn uống"
+  },
+  {
+    "code": "market",
+    "name_en": "Grocery & market",
+    "name_vi": "Chợ / siêu thị",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "convenience",
+    "name_en": "Convenience store",
+    "name_vi": "Tiện lợi / tạp hoá",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "supply",
+    "name_en": "Nail & spa supply",
+    "name_vi": "Supply nail & spa / đồ nghề",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "cosmetic",
+    "name_en": "Cosmetics & perfume",
+    "name_vi": "Mỹ phẩm / nước hoa",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "import",
+    "name_en": "Imported goods",
+    "name_vi": "Hàng xách tay",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "fashion",
+    "name_en": "Fashion & áo dài",
+    "name_vi": "Thời trang / áo dài",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "shoes",
+    "name_en": "Shoes & bags",
+    "name_vi": "Giày / túi xách",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "jewelry",
+    "name_en": "Jewelry & gold",
+    "name_vi": "Vàng bạc / trang sức",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "electronics",
+    "name_en": "Phones & electronics",
+    "name_vi": "Điện thoại / điện tử",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "furniture",
+    "name_en": "Furniture & appliances",
+    "name_vi": "Nội thất / gia dụng",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "flower",
+    "name_en": "Flowers & gifts",
+    "name_vi": "Hoa tươi / quà tặng",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "eyewear",
+    "name_en": "Eyewear store",
+    "name_vi": "Kính thời trang",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "shop_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Shopping",
+    "group_vi": "Mua sắm"
+  },
+  {
+    "code": "dental",
+    "name_en": "Dentist",
+    "name_vi": "Nha sĩ",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "eye",
+    "name_en": "Optometry",
+    "name_vi": "Mắt kính / nhãn khoa",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "clinic",
+    "name_en": "Family doctor & clinic",
+    "name_vi": "Bác sĩ gia đình / phòng khám",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "specialist",
+    "name_en": "Medical specialist",
+    "name_vi": "Bác sĩ chuyên khoa",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "chiro",
+    "name_en": "Chiropractic & physical therapy",
+    "name_vi": "Chiropractor / vật lý trị liệu",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "acupuncture",
+    "name_en": "Acupuncture & herbal",
+    "name_vi": "Châm cứu / đông y",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "pharm",
+    "name_en": "Pharmacy & supplements",
+    "name_vi": "Nhà thuốc / thuốc bổ",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "lab",
+    "name_en": "Lab & imaging",
+    "name_vi": "Xét nghiệm / chẩn đoán",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "mental",
+    "name_en": "Mental health & counseling",
+    "name_vi": "Tâm lý / tư vấn",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "homehealth",
+    "name_en": "Home health & senior care",
+    "name_vi": "Chăm sóc người già / tại nhà",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "health_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Health",
+    "group_vi": "Sức khoẻ"
+  },
+  {
+    "code": "carwash",
+    "name_en": "Car wash & detailing",
+    "name_vi": "Rửa xe / detailing",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "mechanic",
+    "name_en": "Auto repair & oil change",
+    "name_vi": "Sửa xe / thay nhớt",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "tire",
+    "name_en": "Tires & brakes",
+    "name_vi": "Lốp / thắng",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "bodyshop",
+    "name_en": "Body shop & paint",
+    "name_vi": "Body shop / sơn xe",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "tint",
+    "name_en": "Tint · accessories · audio",
+    "name_vi": "Tint / phụ kiện / audio",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "dealer",
+    "name_en": "Car sales & dealer",
+    "name_vi": "Mua bán xe",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "carrental",
+    "name_en": "Car rental",
+    "name_vi": "Cho thuê xe",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "ride",
+    "name_en": "Rides · taxi · airport",
+    "name_vi": "Đưa đón / taxi / sân bay",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "bus",
+    "name_en": "Intercity bus",
+    "name_vi": "Xe đò / xe khách",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "moving",
+    "name_en": "Moving & hauling",
+    "name_vi": "Vận chuyển / dọn nhà",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "cargo",
+    "name_en": "Cargo to Vietnam",
+    "name_vi": "Gửi hàng về VN / cargo",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "inspection",
+    "name_en": "Inspection & registration",
+    "name_vi": "Đăng kiểm / giấy tờ xe",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "auto_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Auto & transport",
+    "group_vi": "Xe & di chuyển"
+  },
+  {
+    "code": "clean",
+    "name_en": "House cleaning",
+    "name_vi": "Dọn dẹp nhà cửa",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "remodel",
+    "name_en": "Remodeling & contractor",
+    "name_vi": "Sửa nhà / remodel",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "plumbing",
+    "name_en": "Electrical & plumbing",
+    "name_vi": "Điện / nước",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "hvac",
+    "name_en": "HVAC",
+    "name_vi": "Điện lạnh / HVAC",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "roof",
+    "name_en": "Roofing",
+    "name_vi": "Mái nhà / roofing",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "floor",
+    "name_en": "Flooring & tile",
+    "name_vi": "Sàn / gạch / đá",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "paint",
+    "name_en": "Painting",
+    "name_vi": "Sơn nhà",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "landscape",
+    "name_en": "Landscaping",
+    "name_vi": "Sân vườn / cây cảnh",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "pool",
+    "name_en": "Pool service",
+    "name_vi": "Hồ bơi",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "pest",
+    "name_en": "Pest control",
+    "name_vi": "Diệt côn trùng",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "garage",
+    "name_en": "Doors · garage · windows",
+    "name_vi": "Cửa / garage / cửa sổ",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "security",
+    "name_en": "Security & smart home",
+    "name_vi": "Camera / an ninh / smart home",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "laundry",
+    "name_en": "Laundry & dry cleaning",
+    "name_vi": "Giặt ủi / dry clean",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "locksmith",
+    "name_en": "Locksmith",
+    "name_vi": "Thợ khoá",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "home_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Home & repair",
+    "group_vi": "Nhà cửa & sửa chữa"
+  },
+  {
+    "code": "tax",
+    "name_en": "Tax & accounting",
+    "name_vi": "Thuế / kế toán",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "insurance",
+    "name_en": "Insurance",
+    "name_vi": "Bảo hiểm",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "remit",
+    "name_en": "Money transfer & exchange",
+    "name_vi": "Gửi tiền / đổi tiền",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "loan",
+    "name_en": "Loans & mortgage",
+    "name_vi": "Vay / mortgage",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "immigration",
+    "name_en": "Immigration lawyer",
+    "name_vi": "Luật sư di trú",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "injury",
+    "name_en": "Injury lawyer",
+    "name_vi": "Luật sư tai nạn / thương tích",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "lawyer",
+    "name_en": "Family & business lawyer",
+    "name_vi": "Luật sư gia đình / kinh doanh",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "notary",
+    "name_en": "Notary & translation",
+    "name_vi": "Công chứng / dịch thuật",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "realtor",
+    "name_en": "Real estate agent",
+    "name_vi": "Địa ốc mua bán",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "rental",
+    "name_en": "Rental & property management",
+    "name_vi": "Cho thuê / quản lý nhà",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "invest",
+    "name_en": "Investing & crypto",
+    "name_vi": "Đầu tư / crypto",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "finance_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Finance · legal · real estate",
+    "group_vi": "Tài chính · pháp lý · địa ốc"
+  },
+  {
+    "code": "flight",
+    "name_en": "Flights",
+    "name_vi": "Vé máy bay",
+    "group_en": "Travel & stay",
+    "group_vi": "Du lịch & lưu trú"
+  },
+  {
+    "code": "tour",
+    "name_en": "Tours",
+    "name_vi": "Tour / du lịch",
+    "group_en": "Travel & stay",
+    "group_vi": "Du lịch & lưu trú"
+  },
+  {
+    "code": "hotel",
+    "name_en": "Hotels & stays",
+    "name_vi": "Khách sạn / homestay",
+    "group_en": "Travel & stay",
+    "group_vi": "Du lịch & lưu trú"
+  },
+  {
+    "code": "visa",
+    "name_en": "Visa & passport services",
+    "name_vi": "Visa / hộ chiếu / giấy tờ",
+    "group_en": "Travel & stay",
+    "group_vi": "Du lịch & lưu trú"
+  },
+  {
+    "code": "travel_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Travel & stay",
+    "group_vi": "Du lịch & lưu trú"
+  },
+  {
+    "code": "vietschool",
+    "name_en": "Vietnamese language school",
+    "name_vi": "Trường Việt ngữ",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "tutor",
+    "name_en": "Tutoring & test prep",
+    "name_vi": "Dạy kèm / luyện thi",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "beautyschool",
+    "name_en": "Beauty school & license",
+    "name_vi": "Trường nail / thẩm mỹ (license)",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "driving",
+    "name_en": "Driving school",
+    "name_vi": "Dạy lái xe",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "esl",
+    "name_en": "English & citizenship classes",
+    "name_vi": "Tiếng Anh / ESL / quốc tịch",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "arts",
+    "name_en": "Music · art · martial arts",
+    "name_vi": "Nhạc · hoạ · võ · năng khiếu",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "vocational",
+    "name_en": "Vocational & skills",
+    "name_vi": "Đào tạo nghề / kỹ năng",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "edu_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Education & training",
+    "group_vi": "Giáo dục & đào tạo"
+  },
+  {
+    "code": "photo",
+    "name_en": "Photo & video",
+    "name_vi": "Chụp ảnh / quay phim",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "bridal",
+    "name_en": "Bridal & makeup",
+    "name_vi": "Áo cưới / makeup cô dâu",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "planner",
+    "name_en": "Event planning",
+    "name_vi": "Tổ chức tiệc / sự kiện",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "music",
+    "name_en": "Live music · MC · DJ",
+    "name_vi": "Nhạc sống / MC / DJ",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "rentalevent",
+    "name_en": "Party rentals & decor",
+    "name_vi": "Thuê rạp / bàn ghế / trang trí",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "entertain",
+    "name_en": "Entertainment & recreation",
+    "name_vi": "Giải trí / vui chơi",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "event_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Events & entertainment",
+    "group_vi": "Sự kiện & giải trí"
+  },
+  {
+    "code": "daycare",
+    "name_en": "Daycare",
+    "name_vi": "Giữ trẻ / daycare",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "kids",
+    "name_en": "Kids & baby",
+    "name_vi": "Đồ trẻ em / mẹ & bé",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "pet",
+    "name_en": "Pets & grooming",
+    "name_vi": "Thú cưng / grooming",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "vet",
+    "name_en": "Veterinary",
+    "name_vi": "Thú y",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "senior",
+    "name_en": "Senior living & adult daycare",
+    "name_vi": "Nhà dưỡng lão / sinh hoạt người già",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "family_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Family & pets",
+    "group_vi": "Gia đình & thú cưng"
+  },
+  {
+    "code": "print",
+    "name_en": "Printing & signage",
+    "name_vi": "In ấn / bảng hiệu",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "marketing",
+    "name_en": "Marketing · web · design",
+    "name_vi": "Marketing / web / thiết kế",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "software",
+    "name_en": "POS & software",
+    "name_vi": "POS / phần mềm",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "staffing",
+    "name_en": "Staffing & HR",
+    "name_vi": "Tuyển dụng / nhân sự",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "lease",
+    "name_en": "Business for sale · lease · booth",
+    "name_vi": "Sang tiệm / mặt bằng / thuê ghế",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "commercialclean",
+    "name_en": "Commercial cleaning",
+    "name_vi": "Vệ sinh công nghiệp",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "telecom",
+    "name_en": "Telecom & internet",
+    "name_vi": "Viễn thông / internet",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "techrepair",
+    "name_en": "Phone & computer repair",
+    "name_vi": "Sửa điện thoại / máy tính",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "equipment",
+    "name_en": "Commercial equipment",
+    "name_vi": "Thiết bị ngành (nhà hàng, tiệm)",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "biz_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Business services & tech",
+    "group_vi": "Dịch vụ doanh nghiệp & công nghệ"
+  },
+  {
+    "code": "temple",
+    "name_en": "Temple & church",
+    "name_vi": "Chùa / nhà thờ",
+    "group_en": "Community & non-profit",
+    "group_vi": "Cộng đồng & phi lợi nhuận"
+  },
+  {
+    "code": "association",
+    "name_en": "Associations",
+    "name_vi": "Hội đoàn / cộng đồng",
+    "group_en": "Community & non-profit",
+    "group_vi": "Cộng đồng & phi lợi nhuận"
+  },
+  {
+    "code": "charity",
+    "name_en": "Charity & fundraising",
+    "name_vi": "Từ thiện / gây quỹ",
+    "group_en": "Community & non-profit",
+    "group_vi": "Cộng đồng & phi lợi nhuận"
+  },
+  {
+    "code": "media",
+    "name_en": "Media & press",
+    "name_vi": "Báo chí / radio / truyền hình",
+    "group_en": "Community & non-profit",
+    "group_vi": "Cộng đồng & phi lợi nhuận"
+  },
+  {
+    "code": "community_other",
+    "name_en": "Other",
+    "name_vi": "Khác",
+    "group_en": "Community & non-profit",
+    "group_vi": "Cộng đồng & phi lợi nhuận"
+  }
+]
