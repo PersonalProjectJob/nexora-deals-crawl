@@ -1,7 +1,7 @@
 {
   "source_name": "Slickdeals",
   "source_key": "slickdeals",
-  "crawled_at": "2026-12-09T12:46:22Z",
+  "crawled_at": "2026-12-09T17:46:20Z",
   "kept": [
     {
       "brand": "BJ's Wholesale Club",
@@ -469,7 +469,7 @@
       "brand": "Kendra Scott",
       "title": "other offers",
       "url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
-      "reason": "no verified date or expiry; brand cap 3 not needed"
+      "reason": "other offers (half off one item, BOGO, 15% email code) have no verified date or expiry; kept only the Dec. 24 Buy More Save More offer"
     },
     {
       "brand": "BJ's",
