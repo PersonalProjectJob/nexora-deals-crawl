@@ -1,7 +1,7 @@
 {
  "source_name": "TickedCodes",
  "source_key": "tickedcodes",
- "crawled_at": "2026-12-10T00:46:27Z",
+ "crawled_at": "2026-12-10T05:45:33Z",
  "kept": [
   {
    "brand": "Walgreens",
@@ -21,7 +21,7 @@
    "ends_at": "2026-12-26",
    "source_url": "https://tickedcodes.com/coupons/walgreens/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on walgreens.com, December 9, 2026"
+   "source_checked_label": "Checked on walgreens.com, December 10, 2026"
   },
   {
    "brand": "Walgreens",
@@ -41,7 +41,7 @@
    "ends_at": "2027-01-02",
    "source_url": "https://tickedcodes.com/coupons/walgreens/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on walgreens.com, December 9, 2026"
+   "source_checked_label": "Checked on walgreens.com, December 10, 2026"
   },
   {
    "brand": "Advance Auto Parts",
@@ -61,7 +61,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on advanceautoparts.com, December 9, 2026"
+   "source_checked_label": "Checked on advanceautoparts.com, December 10, 2026"
   },
   {
    "brand": "AutoZone",
@@ -81,7 +81,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/autozone/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on autozone.com, December 9, 2026"
+   "source_checked_label": "Checked on autozone.com, December 10, 2026"
   },
   {
    "brand": "AutoZone",
@@ -101,7 +101,7 @@
    "ends_at": "2026-12-28",
    "source_url": "https://tickedcodes.com/coupons/autozone/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on autozone.com, December 9, 2026"
+   "source_checked_label": "Checked on autozone.com, December 10, 2026"
   },
   {
    "brand": "iHerb",
@@ -121,7 +121,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/iherb/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on iherb.com, December 9, 2026"
+   "source_checked_label": "Checked on iherb.com, December 10, 2026"
   },
   {
    "brand": "iHerb",
@@ -141,7 +141,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/iherb/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on iherb.com, December 9, 2026"
+   "source_checked_label": "Checked on iherb.com, December 10, 2026"
   },
   {
    "brand": "Sephora",
@@ -161,7 +161,7 @@
    "ends_at": "2026-12-24",
    "source_url": "https://tickedcodes.com/coupons/sephora/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on sephora.com, December 9, 2026"
+   "source_checked_label": "Checked on sephora.com, December 10, 2026"
   },
   {
    "brand": "Sephora",
@@ -181,7 +181,7 @@
    "ends_at": "2026-12-13",
    "source_url": "https://tickedcodes.com/coupons/sephora/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on sephora.com, December 9, 2026"
+   "source_checked_label": "Checked on sephora.com, December 10, 2026"
   },
   {
    "brand": "Ulta Beauty",
@@ -201,7 +201,7 @@
    "ends_at": "2026-12-24",
    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on ulta.com, December 9, 2026"
+   "source_checked_label": "Checked on ulta.com, December 10, 2026"
   },
   {
    "brand": "Ulta Beauty",
@@ -221,7 +221,7 @@
    "ends_at": "2026-12-31",
    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on ulta.com, December 9, 2026"
+   "source_checked_label": "Checked on ulta.com, December 10, 2026"
   },
   {
    "brand": "Clinique",
@@ -241,7 +241,7 @@
    "ends_at": "2026-12-14",
    "source_url": "https://tickedcodes.com/coupons/clinique/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on clinique.com, December 9, 2026"
+   "source_checked_label": "Checked on clinique.com, December 10, 2026"
   },
   {
    "brand": "Bath & Body Works",
@@ -261,7 +261,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/bath-and-body-works/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on bathandbodyworks.com, December 9, 2026"
+   "source_checked_label": "Checked on bathandbodyworks.com, December 10, 2026"
   },
   {
    "brand": "Chewy",
@@ -321,7 +321,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/hungryroot/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on hungryroot.com, December 9, 2026"
+   "source_checked_label": "Checked on hungryroot.com, December 10, 2026"
   },
   {
    "brand": "Expedia",
@@ -341,7 +341,7 @@
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/expedia/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on expedia.com, December 9, 2026"
+   "source_checked_label": "Checked on expedia.com, December 10, 2026"
   },
   {
    "brand": "Priceline",
@@ -381,7 +381,7 @@
    "ends_at": "2026-12-13",
    "source_url": "https://tickedcodes.com/coupons/kohls/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on kohls.com, December 9, 2026"
+   "source_checked_label": "Checked on kohls.com, December 10, 2026"
   },
   {
    "brand": "Lenox",
@@ -390,18 +390,18 @@
    "business_city": "",
    "business_state": "",
    "business_zip": "",
-   "title": "Extra 30% off + free shipping sitewide",
-   "description": "Last-Chance Cyber Sale; sitewide on lenox.com, plus free shipping.",
+   "title": "Extra 50% off 2026 Annuals",
+   "description": "Dated 2026 Annuals collection on lenox.com.",
    "availability": "Online",
    "discount_type": "percent",
-   "discount_value": 30,
+   "discount_value": 50,
    "discount_label": "",
-   "code": "CYBER30",
+   "code": "2026ANNUALS",
    "industry": "shop_other",
    "ends_at": "",
    "source_url": "https://tickedcodes.com/coupons/lenox/",
    "no_detail_link_reason": "TickedCodes lists deals per brand page only; no per-deal URL.",
-   "source_checked_label": "Checked on lenox.com, December 9, 2026"
+   "source_checked_label": "Checked on lenox.com, December 10, 2026"
   }
  ],
  "skipped": [
@@ -440,6 +440,12 @@
    "title": "various",
    "url": "https://tickedcodes.com/coupons/",
    "reason": "Target of 20 reached; not selected"
+  },
+  {
+   "brand": "Lenox",
+   "title": "CYBER30 Extra 30% off + free shipping sitewide",
+   "url": "https://tickedcodes.com/coupons/lenox/",
+   "reason": "No longer listed as working on 2026-12-10 (code history shows Dec 9 only); replaced by 2026ANNUALS"
   }
  ]
 }

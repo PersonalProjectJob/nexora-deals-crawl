@@ -1,7 +1,7 @@
 {
  "source_name": "DealNews",
  "source_key": "dealnews",
- "crawled_at": "2026-12-10T00:46:35Z",
+ "crawled_at": "2026-12-10T05:46:02Z",
  "kept": [
   {
    "brand": "Uber Eats",
@@ -41,7 +41,7 @@
    "ends_at": "",
    "source_url": "https://www.dealnews.com/Red-Lobster-Feast-Four-Me-for-13-dine-in-only/22481720.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 8 hrs ago"
+   "source_checked_label": "Verified 11 hrs ago"
   },
   {
    "brand": "Paris Baguette",
@@ -61,7 +61,7 @@
    "ends_at": "2026-12-20",
    "source_url": "https://www.dealnews.com/Paris-Baguette-12-Days-of-Sweet-Deals-Daily-deals-thru-Dec-20-in-cafe-only/22481743.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 8 hrs ago"
+   "source_checked_label": "Verified 9 hrs ago"
   },
   {
    "brand": "7 Brew",
@@ -78,10 +78,10 @@
    "discount_label": "Daily holiday deals",
    "code": "",
    "industry": "drink",
-   "ends_at": "",
+   "ends_at": "2026-12-13",
    "source_url": "https://www.dealnews.com/7-Days-of-7-Brew-Holiday-Deals-Daily-deals-thru-Dec-12-in-store-only/22481678.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 8 hrs ago"
+   "source_checked_label": "Verified 14 hrs ago"
   },
   {
    "brand": "Starbucks",
@@ -101,7 +101,7 @@
    "ends_at": "2026-12-21",
    "source_url": "https://www.dealnews.com/Starbucks-For-Life-Game-Win-freebies-shipping-varies/22481702.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 8 hrs ago"
+   "source_checked_label": "Verified 11 hrs ago"
   },
   {
    "brand": "Cheryl's Cookies",
@@ -121,7 +121,7 @@
    "ends_at": "2026-12-10",
    "source_url": "https://www.dealnews.com/Cheryls-Holiday-Cookie-Deals-Buy-one-get-one-50-off-shipping-varies/22481746.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 8 hrs ago"
+   "source_checked_label": "Verified 13 hrs ago"
   },
   {
    "brand": "Harry & David",
@@ -141,7 +141,7 @@
    "ends_at": "2026-12-17",
    "source_url": "https://www.dealnews.com/Harry-David-Christmas-Gift-Basket-Deals-Buy-one-get-one-50-Off-shipping-varies/22481477.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 11 hrs ago"
+   "source_checked_label": "Verified 16 hrs ago"
   },
   {
    "brand": "Walgreens",
@@ -181,7 +181,7 @@
    "ends_at": "2026-12-31",
    "source_url": "https://www.dealnews.com/CVS-Coupon-for-5-off-20-Free-w-vaccine/22482036.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 3 hrs ago"
+   "source_checked_label": "Verified 9 hrs ago"
   },
   {
    "brand": "Sephora",
@@ -204,26 +204,6 @@
    "source_checked_label": "Verified 5 days ago"
   },
   {
-   "brand": "Victoria's Secret",
-   "brand_domain": "victoriassecret.com",
-   "business_street": "",
-   "business_city": "Reynoldsburg",
-   "business_state": "OH",
-   "business_zip": "43068",
-   "title": "Beauty Sale: 50% off all beauty",
-   "description": "All beauty products 50% off today only (perfume, body mists, lotions, oils, gift sets, lip, candles). Free shipping on $50+ for rewards members. No code needed for the 50% off.",
-   "availability": "Online",
-   "discount_type": "percent",
-   "discount_value": 50,
-   "discount_label": "",
-   "code": "",
-   "industry": "cosmetic",
-   "ends_at": "2026-12-10",
-   "source_url": "https://www.dealnews.com/Victorias-Secret-Beauty-Sale-50-off-free-shipping-w-50/22481486.html",
-   "no_detail_link_reason": "",
-   "source_checked_label": "Verified 10 hrs ago"
-  },
-  {
    "brand": "Bath & Body Works",
    "brand_domain": "bathandbodyworks.com",
    "business_street": "",
@@ -241,7 +221,7 @@
    "ends_at": "",
    "source_url": "https://www.dealnews.com/Bath-Body-Works-3-Wick-Candles-50-off-free-shipping-w-50/22481319.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 12 hrs ago"
+   "source_checked_label": "Verified 18 hrs ago"
   },
   {
    "brand": "Great Wolf Lodge",
@@ -341,7 +321,7 @@
    "ends_at": "2026-12-10",
    "source_url": "https://www.dealnews.com/Uniqlo-Holiday-Sale-for-From-20-free-shipping-w-99/22482273.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 1 hr ago"
+   "source_checked_label": "Verified 6 hrs ago"
   },
   {
    "brand": "Kohl's",
@@ -361,7 +341,7 @@
    "ends_at": "",
    "source_url": "https://www.dealnews.com/Christmas-Sweater-Deals-at-Kohls-for-From-15-free-shipping-w-49/22481282.html",
    "no_detail_link_reason": "",
-   "source_checked_label": "Verified 13 hrs ago"
+   "source_checked_label": "Verified 19 hrs ago"
   },
   {
    "brand": "Walmart",
@@ -432,6 +412,12 @@
    "title": "store promo-code feature pages",
    "url": "",
    "reason": "Pages are editorial articles with no store-specific verified offer cards"
+  },
+  {
+   "brand": "Victoria's Secret",
+   "title": "Beauty Sale: 50% off all beauty",
+   "url": "https://www.dealnews.com/Victorias-Secret-Beauty-Sale-50-off-free-shipping-w-50/22481486.html",
+   "reason": "Page shows Expired Dec 9, 2026 (re-checked 2026-12-10); source URL returns 404"
   }
  ]
 }
