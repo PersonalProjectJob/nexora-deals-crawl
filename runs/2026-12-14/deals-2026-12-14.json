@@ -1034,10 +1034,11 @@
     "business": {
       "name": "Sephora",
       "city": "San Francisco",
-      "state": "CA"
+      "state": "CA",
+      "zip": "94105"
     },
-    "title": "Free Same-Day Delivery",
-    "description": "Free Same-Day Delivery on Same-Day Delivery orders. Until 12/24 at 12pm PT; terms apply.",
+    "title": "Free Same-Day Delivery with code GIFTNOW",
+    "description": "Same-Day Delivery orders; until 12/24 at 12pm PT; terms apply.",
     "availability": "Online",
     "discount_type": "text",
     "discount_label": "Free Same-Day Delivery",
@@ -1048,18 +1049,19 @@
     "source_url": "https://tickedcodes.com/coupons/sephora/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-sephora-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
     "business": {
       "name": "Sephora",
       "city": "San Francisco",
-      "state": "CA"
+      "state": "CA",
+      "zip": "94105"
     },
     "title": "25% off your first purchase with a new Sephora credit card",
     "description": "When you open and use the card; exclusions apply. Get code on source page.",
-    "availability": "Online",
+    "availability": "Online and in store",
     "discount_type": "percent",
     "discount_value": 25,
     "industry": "cosmetic",
@@ -1068,7 +1070,7 @@
     "source_url": "https://tickedcodes.com/coupons/sephora/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-sephora-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
@@ -1078,18 +1080,18 @@
       "state": "IL",
       "zip": "60440"
     },
-    "title": "Big Holiday Beauty Sale: up to 40% off",
-    "description": "In store and online; new deals each week.",
-    "availability": "Online & in-store",
+    "title": "Big Holiday Beauty Sale: up to 40% off, new deals each week",
+    "description": "In store and online; select items; new deals each week.",
+    "availability": "Online and in store",
     "discount_type": "text",
-    "discount_label": "Up to 40% off",
+    "discount_label": "Up to 40% off holiday beauty sale",
     "industry": "cosmetic",
     "starts_at": "2026-12-14",
     "ends_at": "2026-12-24",
     "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-ultabeauty-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/ulta.com"
   },
   {
@@ -1110,17 +1112,18 @@
     "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-ultabeauty-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/ulta.com"
   },
   {
     "business": {
       "name": "Bath & Body Works",
-      "city": "Columbus",
-      "state": "OH"
+      "city": "Reynoldsburg",
+      "state": "OH",
+      "zip": "43068"
     },
     "title": "Winter Sale: 50% off select items",
-    "description": "Online only; limited time. Get code on source page.",
+    "description": "Online only; limited time; no code needed. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 50,
@@ -1129,14 +1132,15 @@
     "source_url": "https://tickedcodes.com/coupons/bath-and-body-works/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-bathbodyworks-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/bathandbodyworks.com"
   },
   {
     "business": {
       "name": "Bath & Body Works",
-      "city": "Columbus",
-      "state": "OH"
+      "city": "Reynoldsburg",
+      "state": "OH",
+      "zip": "43068"
     },
     "title": "Free shipping on $50+ orders",
     "description": "Orders of $50 or more.",
@@ -1148,30 +1152,36 @@
     "source_url": "https://tickedcodes.com/coupons/bath-and-body-works/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-bathbodyworks-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/bathandbodyworks.com"
   },
   {
     "business": {
-      "name": "Chewy"
+      "name": "Chewy",
+      "city": "Plantation",
+      "state": "FL",
+      "zip": "33324"
     },
-    "title": "New customers: free eGift Card with $49+ order",
-    "description": "New customers; enter code WELCOME with $49+ in eligible items; product pages say $25 eGift Card, code terms say $20; limit 1 per order and 1 order per customer; brand exclusions apply; while supplies last.",
+    "title": "New customers: free eGift Card with your $49+ order (code WELCOME)",
+    "description": "New customers; enter code WELCOME with $49+ in eligible items; source notes product pages say $25 eGift Card while code terms say $20; limit 1 per order and 1 order per customer; brand exclusions apply; while supplies last.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "Free eGift Card with $49+ order",
+    "discount_label": "Free eGift Card with $49+ new-customer order",
     "code": "WELCOME",
     "industry": "pet",
     "starts_at": "2026-12-14",
     "source_url": "https://tickedcodes.com/coupons/chewy/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-chewy-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
-      "name": "Chewy"
+      "name": "Chewy",
+      "city": "Plantation",
+      "state": "FL",
+      "zip": "33324"
     },
     "title": "Limited time: 50% off Frisco holiday toys",
     "description": "Select Frisco holiday toys; no code needed. Get code on source page.",
@@ -1183,17 +1193,38 @@
     "source_url": "https://tickedcodes.com/coupons/chewy/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-chewy-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
+    "logo_url": "https://logo.clearbit.com/chewy.com"
+  },
+  {
+    "business": {
+      "name": "Chewy",
+      "city": "Plantation",
+      "state": "FL",
+      "zip": "33324"
+    },
+    "title": "Save 35% on your first Autoship order",
+    "description": "New customers; set up Autoship; select items. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 35,
+    "industry": "pet",
+    "starts_at": "2026-12-14",
+    "source_url": "https://tickedcodes.com/coupons/chewy/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-chewy-03",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
       "name": "Advance Auto Parts",
       "city": "Raleigh",
-      "state": "NC"
+      "state": "NC",
+      "zip": "27609"
     },
-    "title": "10% off with no minimum, 20% off $100+",
-    "description": "Online orders sitewide; exclusions apply; online only.",
+    "title": "10% off with no minimum, 20% off $100+ (code WINTER10)",
+    "description": "Online orders sitewide; exclusions apply (see site terms); online only.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 10,
@@ -1203,38 +1234,39 @@
     "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-advanceautoparts-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   },
   {
     "business": {
       "name": "Advance Auto Parts",
       "city": "Raleigh",
-      "state": "NC"
+      "state": "NC",
+      "zip": "27609"
     },
     "title": "Save up to 80% on clearance items",
     "description": "While supplies last.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "Up to 80% off clearance",
+    "discount_label": "Up to 80% off clearance items",
     "industry": "auto_other",
     "starts_at": "2026-12-14",
     "ends_at": "2027-01-03",
     "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-advanceautoparts-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   },
   {
     "business": {
       "name": "AutoZone",
-      "street": "123 South Front Street",
+      "street": "123 S Front St",
       "city": "Memphis",
       "state": "TN",
       "zip": "38103"
     },
-    "title": "20% off orders over $100 + free next-day delivery",
+    "title": "20% off orders over $100 + free next-day delivery (code WINTERREADY)",
     "description": "Eligible Ship-To-Home items only; $100 minimum; includes free next-day delivery on eligible items.",
     "availability": "Online",
     "discount_type": "percent",
@@ -1245,20 +1277,20 @@
     "source_url": "https://tickedcodes.com/coupons/autozone/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-autozone-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/autozone.com"
   },
   {
     "business": {
       "name": "AutoZone",
-      "street": "123 South Front Street",
+      "street": "123 S Front St",
       "city": "Memphis",
       "state": "TN",
       "zip": "38103"
     },
     "title": "Save $70 on the Duralast 265-piece mechanic's tool set",
     "description": "No code needed. Get code on source page.",
-    "availability": "Online",
+    "availability": "Online and in store",
     "discount_type": "amount",
     "discount_value": 70,
     "industry": "auto_other",
@@ -1267,7 +1299,7 @@
     "source_url": "https://tickedcodes.com/coupons/autozone/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-autozone-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/autozone.com"
   },
   {
@@ -1275,7 +1307,7 @@
       "name": "iHerb"
     },
     "title": "20% off sitewide (Holiday Wellness Sale)",
-    "description": "Sitewide; exclusions apply.",
+    "description": "Sitewide; exclusions apply. Ends 2026-12-14; recheck before posting.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1286,25 +1318,26 @@
     "source_url": "https://tickedcodes.com/coupons/iherb/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-iherb-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/iherb.com"
   },
   {
     "business": {
       "name": "iHerb"
     },
-    "title": "10% off orders over $80",
-    "description": "Orders over $80; maximum discount $100; other limitations apply.",
+    "title": "20% off select Nutricost supplements",
+    "description": "Select Nutricost supplements; restrictions apply; ends 12/31/26 at 11:59 PM PT.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 10,
-    "code": "GOLDUS",
+    "discount_value": 20,
+    "code": "DEC26NC",
     "industry": "pharm",
     "starts_at": "2026-12-14",
+    "ends_at": "2026-12-31",
     "source_url": "https://tickedcodes.com/coupons/iherb/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-iherb-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/iherb.com"
   },
   {
@@ -1326,7 +1359,7 @@
     "source_url": "https://tickedcodes.com/coupons/walgreens/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-walgreens-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
@@ -1337,7 +1370,7 @@
       "zip": "60015"
     },
     "title": "25% off regular-price FSA-eligible items",
-    "description": "Regular-priced FSA-eligible products on Walgreens.com; excludes items already on promotion, taxes, shipping, bulk, back-ordered and out-of-stock items; can't combine with other promo codes.",
+    "description": "Regular-priced FSA-eligible products on Walgreens.com; excludes items already on promotion, taxes, shipping, bulk, back-ordered and out-of-stock items; can't be combined with other promo codes; 1 use per order, 3 per account.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 25,
@@ -1348,86 +1381,58 @@
     "source_url": "https://tickedcodes.com/coupons/walgreens/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-walgreens-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
-      "name": "GNC",
-      "city": "Pittsburgh",
-      "state": "PA"
+      "name": "GNC"
     },
     "title": "BOGO free Total Lean singles and cases",
     "description": "Participating stores or Buy Online, Pick Up In Store; item of equal or lesser value; must buy 2; select products.",
-    "availability": "Online & in-store",
+    "availability": "Online and in store",
     "discount_type": "text",
-    "discount_label": "BOGO free Total Lean",
+    "discount_label": "BOGO free Total Lean singles and cases",
     "industry": "pharm",
     "starts_at": "2026-12-14",
     "source_url": "https://tickedcodes.com/coupons/gnc/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-gnc-01",
-    "fetched_at": "2026-12-14T18:10:00Z",
+    "fetched_at": "2026-12-14T23:47:11Z",
     "logo_url": "https://logo.clearbit.com/gnc.com"
   },
   {
     "business": {
-      "name": "GNC",
-      "city": "Pittsburgh",
-      "state": "PA"
+      "name": "HelloFresh"
     },
-    "title": "Save 10% when you buy online and pick up in store",
-    "description": "GNC.com and participating stores; select products; exclusions may apply. Get code on source page.",
-    "availability": "Online & in-store",
-    "discount_type": "percent",
-    "discount_value": 10,
-    "industry": "pharm",
-    "starts_at": "2026-12-14",
-    "source_url": "https://tickedcodes.com/coupons/gnc/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-gnc-02",
-    "fetched_at": "2026-12-14T18:10:00Z",
-    "logo_url": "https://logo.clearbit.com/gnc.com"
-  },
-  {
-    "business": {
-      "name": "Walgreens",
-      "city": "Deerfield",
-      "state": "IL",
-      "zip": "60015"
-    },
-    "title": "Extra 15% off $40+ sitewide",
-    "description": "Eligible items on Walgreens.com; $40 minimum; same exclusions as other sitewide codes; 1 use per order, 3 per account.",
+    "title": "Free Breakfast for Life + 10 free meals",
+    "description": "New customers with qualifying auto-renewing subscription; 10 free meals based on first box of 4-person, 5-recipe plan (expires 21 days after offer purchase); not valid on premiums, meal upgrades, add-ons, taxes or shipping; can't be combined with gift cards or other promotions.",
     "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 15,
-    "code": "GIFT15",
-    "industry": "pharm",
+    "discount_type": "text",
+    "discount_label": "Free Breakfast for Life + 10 free meals",
+    "industry": "homefood",
     "starts_at": "2026-12-14",
-    "ends_at": "2026-12-26",
-    "source_url": "https://tickedcodes.com/coupons/walgreens/",
+    "source_url": "https://tickedcodes.com/coupons/hellofresh/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-walgreens-03",
-    "fetched_at": "2026-12-14T18:10:00Z",
-    "logo_url": "https://logo.clearbit.com/walgreens.com"
+    "external_id": "tickedcodes-hellofresh-01",
+    "fetched_at": "2026-12-14T23:47:11Z",
+    "logo_url": "https://logo.clearbit.com/hellofresh.com"
   },
   {
     "business": {
-      "name": "GNC",
-      "city": "Pittsburgh",
-      "state": "PA"
+      "name": "DiscoverCars"
     },
-    "title": "Subscribe to Save: save up to 25% + free shipping",
-    "description": "10% off today and 25% off future orders of GNC Multis, Creatine & Fish Oil; select products; exclusions apply; can't be combined with other offers. Get code on source page.",
+    "title": "Save up to 70% on car rentals",
+    "description": "Prices vary by location and dates; no code needed.",
     "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 25,
-    "industry": "pharm",
+    "discount_type": "text",
+    "discount_label": "Up to 70% off car rentals",
+    "industry": "carrental",
     "starts_at": "2026-12-14",
-    "source_url": "https://tickedcodes.com/coupons/gnc/",
+    "source_url": "https://tickedcodes.com/coupons/discovercars/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-gnc-03",
-    "fetched_at": "2026-12-14T18:10:00Z",
-    "logo_url": "https://logo.clearbit.com/gnc.com"
+    "external_id": "tickedcodes-discovercars-01",
+    "fetched_at": "2026-12-14T23:47:11Z",
+    "logo_url": "https://logo.clearbit.com/discovercars.com"
   }
 ]
