@@ -1,18 +1,18 @@
 {
   "source_name": "Slickdeals",
   "source_key": "slickdeals",
-  "crawled_at": "2026-12-15T00:47:23Z",
+  "crawled_at": "2026-12-15T05:47:26Z",
   "kept": [
     {
       "brand": "BJ's Wholesale Club",
       "brand_domain": "bjs.com",
-      "business_street": "350 Campus Drive",
+      "business_street": "",
       "business_city": "Marlborough",
       "business_state": "MA",
       "business_zip": "01752",
-      "title": "Up to 25% off everyday grocery with digital coupons",
-      "description": "BJ's digital coupons take up to 25% off everyday grocery shopping. Membership required.",
-      "availability": "In-club and online",
+      "title": "Up to 25% off everyday grocery shopping with digital coupons",
+      "description": "BJ's digital coupons take up to 25% off everyday grocery shopping. Membership required for BJ's savings. No code needed.",
+      "availability": "Online",
       "discount_type": "percent",
       "discount_value": 25,
       "discount_label": "",
@@ -20,38 +20,38 @@
       "industry": "market",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/bjs-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
       "brand": "BJ's Wholesale Club",
       "brand_domain": "bjs.com",
-      "business_street": "350 Campus Drive",
+      "business_street": "",
       "business_city": "Marlborough",
       "business_state": "MA",
       "business_zip": "01752",
-      "title": "Clearance markdowns up to 50% off",
-      "description": "Clearance section runs markdowns up to 50% off thousands of items storewide. Membership required.",
-      "availability": "In-club and online",
+      "title": "Clearance markdowns up to 50% off thousands of items",
+      "description": "Clearance section runs markdowns up to 50% off thousands of items storewide. Membership required. No code needed.",
+      "availability": "Online",
       "discount_type": "percent",
       "discount_value": 50,
       "discount_label": "",
       "code": "",
-      "industry": "market",
+      "industry": "shop_other",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/bjs-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
       "brand": "Ruggable",
       "brand_domain": "ruggable.com",
       "business_street": "",
-      "business_city": "Los Angeles",
-      "business_state": "CA",
+      "business_city": "",
+      "business_state": "",
       "business_zip": "",
-      "title": "20% off sitewide with NEWRUG20",
-      "description": "Code NEWRUG20 takes 20% off sitewide.",
+      "title": "20% off Ruggable with code NEWRUG20",
+      "description": "Code NEWRUG20: 20% off sitewide. Free standard shipping on every order. Only one code per order typically.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -60,38 +60,18 @@
       "industry": "furniture",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
       "brand": "Ruggable",
       "brand_domain": "ruggable.com",
       "business_street": "",
-      "business_city": "Los Angeles",
-      "business_state": "CA",
+      "business_city": "",
+      "business_state": "",
       "business_zip": "",
-      "title": "20% off sitewide with HOME20P5J2JC2R",
-      "description": "Code HOME20P5J2JC2R takes 20% off sitewide.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 20,
-      "discount_label": "",
-      "code": "HOME20P5J2JC2R",
-      "industry": "furniture",
-      "ends_at": "",
-      "source_url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Verified active as of December 9, 2026"
-    },
-    {
-      "brand": "Ruggable",
-      "brand_domain": "ruggable.com",
-      "business_street": "",
-      "business_city": "Los Angeles",
-      "business_state": "CA",
-      "business_zip": "",
-      "title": "15% off storewide with ATOMIC15",
-      "description": "Code ATOMIC15 saves 15% on storewide or machine-washable rug orders.",
+      "title": "15% off Ruggable with code ATOMIC15",
+      "description": "Code ATOMIC15: 15% off storewide or machine-washable rug orders. Free standard shipping on every order. Only one code per order typically.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 15,
@@ -100,28 +80,28 @@
       "industry": "furniture",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
-      "brand": "Kendra Scott",
-      "brand_domain": "kendrascott.com",
+      "brand": "Ruggable",
+      "brand_domain": "ruggable.com",
       "business_street": "",
-      "business_city": "Austin",
-      "business_state": "TX",
+      "business_city": "",
+      "business_state": "",
       "business_zip": "",
-      "title": "Buy More, Save More: up to 30% off jewelry",
-      "description": "Buy More, Save More offer takes up to 30% off jewelry through Dec. 24.",
+      "title": "15% off Ruggable with code BUNDLEUP15",
+      "description": "Code BUNDLEUP15: 15% off storewide or machine-washable rug orders. Free standard shipping on every order. Only one code per order typically.",
       "availability": "Online",
       "discount_type": "percent",
-      "discount_value": 30,
+      "discount_value": 15,
       "discount_label": "",
-      "code": "",
-      "industry": "jewelry",
-      "ends_at": "2026-12-24",
-      "source_url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Running offer, expires Dec. 24 (page dated December 09, 2026)"
+      "code": "BUNDLEUP15",
+      "industry": "furniture",
+      "ends_at": "",
+      "source_url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
+      "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
       "brand": "Tello",
@@ -131,7 +111,7 @@
       "business_state": "",
       "business_zip": "",
       "title": "25% off any phone plan for the first six months",
-      "description": "25% off any Tello phone plan for the first six months.",
+      "description": "25% off any Tello phone plan for the first six months; no contract. No code needed.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 25,
@@ -140,27 +120,7 @@
       "industry": "telecom",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/tello-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Verified active as of December 9, 2026"
-    },
-    {
-      "brand": "Tello",
-      "brand_domain": "tello.com",
-      "business_street": "",
-      "business_city": "",
-      "business_state": "",
-      "business_zip": "",
-      "title": "Students: up to 50% off Tello phone plans",
-      "description": "Students can save up to 50% off Tello plans with eligible verification.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 50,
-      "discount_label": "",
-      "code": "",
-      "industry": "telecom",
-      "ends_at": "",
-      "source_url": "https://daily.slickdeals.net/stores/tello-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
@@ -171,16 +131,16 @@
       "business_state": "",
       "business_zip": "",
       "title": "$100 off select smartphones",
-      "description": "$100 off select smartphones on Tello.",
+      "description": "$100 off select smartphones at Tello. No code needed.",
       "availability": "Online",
       "discount_type": "amount",
       "discount_value": 100,
       "discount_label": "",
       "code": "",
-      "industry": "telecom",
+      "industry": "electronics",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/tello-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of December 9, 2026"
     },
     {
@@ -190,8 +150,8 @@
       "business_city": "",
       "business_state": "",
       "business_zip": "",
-      "title": "30% off any single item",
-      "description": "Code DWW-ZSBV-RVV5-EG takes 30% off any single item.",
+      "title": "30% off any single item with code",
+      "description": "Code DWW-ZSBV-RVV5-EG takes 30% off any single item at Design Within Reach.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 30,
@@ -200,28 +160,8 @@
       "industry": "furniture",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/design-within-reach-promo-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Verified active as of Dec. 9, 2026"
-    },
-    {
-      "brand": "Design Within Reach",
-      "brand_domain": "dwr.com",
-      "business_street": "",
-      "business_city": "",
-      "business_state": "",
-      "business_zip": "",
-      "title": "Free shipping on orders of $2,500+",
-      "description": "Free shipping applies to orders of $2,500 or more through Dec. 24.",
-      "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "Free shipping on orders $2,500+",
-      "code": "",
-      "industry": "furniture",
-      "ends_at": "2026-12-24",
-      "source_url": "https://daily.slickdeals.net/stores/design-within-reach-promo-code/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Running offer, expires Dec. 24 (page dated December 09, 2026)"
     },
     {
       "brand": "BoxLunch",
@@ -229,19 +169,19 @@
       "business_street": "",
       "business_city": "City of Industry",
       "business_state": "CA",
-      "business_zip": "",
-      "title": "Up to 50% off select items",
-      "description": "Up to 50% off select items through Dec. 28.",
+      "business_zip": "91748",
+      "title": "Up to 50% off select sale styles",
+      "description": "Up to 50% off select items through Dec. 28 (page states no year; article dated December 2026). Select items only.",
       "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 50,
-      "discount_label": "",
+      "discount_type": "text",
+      "discount_value": "",
+      "discount_label": "Up to 50% off select sale styles",
       "code": "",
       "industry": "fashion",
       "ends_at": "2026-12-28",
       "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Running offer, expires Dec. 28 (page dated December 09, 2026)"
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
+      "source_checked_label": "Running expiry: through Dec. 28"
     },
     {
       "brand": "BoxLunch",
@@ -249,99 +189,113 @@
       "business_street": "",
       "business_city": "City of Industry",
       "business_state": "CA",
-      "business_zip": "",
+      "business_zip": "91748",
       "title": "$10 Disney tote bag with qualifying purchase",
-      "description": "A $10 Disney tote bag is available with qualifying purchases through Dec. 25, 2026.",
+      "description": "$10 Disney tote bag available with qualifying purchases through Dec. 25, 2026.",
       "availability": "Online",
       "discount_type": "text",
       "discount_value": "",
       "discount_label": "$10 Disney tote with qualifying purchase",
       "code": "",
-      "industry": "fashion",
+      "industry": "shop_other",
       "ends_at": "2026-12-25",
       "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
-      "no_detail_link_reason": "Store page has no per-deal URL; using the Slickdeals store page.",
-      "source_checked_label": "Running offer, expires Dec. 25 (page dated December 09, 2026)"
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
+      "source_checked_label": "Running expiry: through Dec. 25, 2026"
+    },
+    {
+      "brand": "Kendra Scott",
+      "brand_domain": "kendrascott.com",
+      "business_street": "",
+      "business_city": "",
+      "business_state": "",
+      "business_zip": "",
+      "title": "Buy More, Save More: up to 30% off jewelry",
+      "description": "Buy More, Save More offer takes up to 30% off jewelry through Dec. 24 (page states no year; article dated December 2026).",
+      "availability": "Online",
+      "discount_type": "percent",
+      "discount_value": 30,
+      "discount_label": "",
+      "code": "",
+      "industry": "jewelry",
+      "ends_at": "2026-12-24",
+      "source_url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
+      "source_checked_label": "Running expiry: through Dec. 24"
     }
   ],
   "skipped": [
     {
-      "brand": "Xfinity",
-      "title": "All offers on page",
-      "url": "https://daily.slickdeals.net/stores/xfinity-promo-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
-    },
-    {
-      "brand": "Vistaprint",
-      "title": "All offers on page",
-      "url": "https://daily.slickdeals.net/stores/vistaprint-coupon/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
-    },
-    {
-      "brand": "Staples Print",
-      "title": "All offers on page",
-      "url": "https://daily.slickdeals.net/stores/staples-printing-coupon/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
-    },
-    {
       "brand": "Factor",
-      "title": "All offers on page",
+      "title": "Promo codes (WHAL130FREE etc.)",
       "url": "https://daily.slickdeals.net/stores/factor75-promo-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
+      "reason": "No verified/active-as-of date or running expiry on page"
     },
     {
       "brand": "Greyhound",
-      "title": "All offers on page",
+      "title": "Military 10% off",
       "url": "https://daily.slickdeals.net/stores/greyhound-promo-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
+      "reason": "No verified/active-as-of date or running expiry on page"
     },
     {
-      "brand": "Jos. A. Bank",
-      "title": "All offers on page",
-      "url": "https://daily.slickdeals.net/stores/jos-a-bank-promo-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
-    },
-    {
-      "brand": "xTool",
-      "title": "All offers on page",
-      "url": "https://daily.slickdeals.net/stores/xtool-discount-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
+      "brand": "Xfinity",
+      "title": "NEWOFF30 30% off",
+      "url": "https://daily.slickdeals.net/stores/xfinity-promo-code/",
+      "reason": "No verified/active-as-of date or running expiry on page"
     },
     {
       "brand": "Global Industrial",
-      "title": "All offers on page",
+      "title": "E15 / AUB codes",
       "url": "https://daily.slickdeals.net/stores/globalindustrial-promo-code/",
-      "reason": "No 'verified/active as of' statement or running expiry on page (only publish date Dec 9)"
+      "reason": "No verified/active-as-of date or running expiry on page"
+    },
+    {
+      "brand": "Jos. A. Bank",
+      "title": "SAVE25 / JAMESL15 / clearance",
+      "url": "https://daily.slickdeals.net/stores/jos-a-bank-promo-code/",
+      "reason": "No verified/active-as-of date or running expiry on page"
+    },
+    {
+      "brand": "Staples Print",
+      "title": "66022 / 84007 codes",
+      "url": "https://daily.slickdeals.net/stores/staples-printing-coupon/",
+      "reason": "No verified/active-as-of date or running expiry on page"
+    },
+    {
+      "brand": "VistaPrint",
+      "title": "NEW20 / HOLIDAY codes",
+      "url": "https://daily.slickdeals.net/stores/vistaprint-coupon/",
+      "reason": "No verified/active-as-of date or running expiry on page"
+    },
+    {
+      "brand": "xTool",
+      "title": "NEW80 / SLICKDEALS codes",
+      "url": "https://daily.slickdeals.net/stores/xtool-discount-code/",
+      "reason": "No verified/active-as-of date or running expiry on page"
     },
     {
       "brand": "Ruggable",
       "title": "SAMMYPUR10 10% off",
       "url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
-      "reason": "Expired 2026-12-10"
+      "reason": "Expired 2026-12-10, before crawl date"
     },
     {
       "brand": "Ruggable",
-      "title": "Other 15% codes / clearance",
+      "title": "HOME20P5J2JC2R",
       "url": "https://daily.slickdeals.net/stores/ruggable-discount-code/",
-      "reason": "Max 3 per brand"
-    },
-    {
-      "brand": "Kendra Scott",
-      "title": "Other offers (50% off one item, 15% email code etc.)",
-      "url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
-      "reason": "No verification or expiry stated"
-    },
-    {
-      "brand": "BoxLunch",
-      "title": "BOGO / 30% sitewide / rewards",
-      "url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
-      "reason": "No verification or expiry stated"
+      "reason": "Max 3 deals per brand"
     },
     {
       "brand": "Design Within Reach",
-      "title": "Herman Miller/Knoll 20% etc.",
+      "title": "20% Herman Miller/Knoll, free shipping",
       "url": "https://daily.slickdeals.net/stores/design-within-reach-promo-code/",
-      "reason": "Not covered by verified statement; no expiry"
+      "reason": "No verification date for these offers"
+    },
+    {
+      "brand": "Slickdeals stores",
+      "title": "All other store pages",
+      "url": "https://daily.slickdeals.net/stores/page/2/",
+      "reason": "Listing page 2 repeats the same 16 stores; only 16 store pages exist in the listing"
     }
   ]
 }
