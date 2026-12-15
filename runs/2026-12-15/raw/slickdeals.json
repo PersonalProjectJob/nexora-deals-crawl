@@ -1,7 +1,7 @@
 {
   "source_name": "Slickdeals",
   "source_key": "slickdeals",
-  "crawled_at": "2026-12-15T05:47:26Z",
+  "crawled_at": "2026-12-15T10:47:42Z",
   "kept": [
     {
       "brand": "BJ's Wholesale Club",
@@ -222,6 +222,26 @@
       "source_url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
       "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
       "source_checked_label": "Running expiry: through Dec. 24"
+    },
+    {
+      "brand": "Design Within Reach",
+      "brand_domain": "dwr.com",
+      "business_street": "",
+      "business_city": "",
+      "business_state": "",
+      "business_zip": "",
+      "title": "Free shipping on orders of $2,500 or more",
+      "description": "Free shipping applies to orders of $2,500 or more through Dec. 24 (page states no year; article dated December 2026). No code needed.",
+      "availability": "Online",
+      "discount_type": "text",
+      "discount_value": "",
+      "discount_label": "Free shipping on orders $2,500+",
+      "code": "",
+      "industry": "furniture",
+      "ends_at": "2026-12-24",
+      "source_url": "https://daily.slickdeals.net/stores/design-within-reach-promo-code/",
+      "no_detail_link_reason": "Slickdeals store page is an editorial roundup with no per-deal URL; using store page URL.",
+      "source_checked_label": "Running expiry: through Dec. 24"
     }
   ],
   "skipped": [
@@ -289,13 +309,31 @@
       "brand": "Design Within Reach",
       "title": "20% Herman Miller/Knoll, free shipping",
       "url": "https://daily.slickdeals.net/stores/design-within-reach-promo-code/",
-      "reason": "No verification date for these offers"
+      "reason": "No verification date or expiry for the Herman Miller/Knoll 20% offer"
     },
     {
       "brand": "Slickdeals stores",
       "title": "All other store pages",
       "url": "https://daily.slickdeals.net/stores/page/2/",
-      "reason": "Listing page 2 repeats the same 16 stores; only 16 store pages exist in the listing"
+      "reason": "Listing page 2 repeats the same 16 stores (index lists only 16 store pages); all 14 usable store pages fetched"
+    },
+    {
+      "brand": "BoxLunch",
+      "title": "70% off second Disney item / Marvel BOGO / 30% off pop culture",
+      "url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
+      "reason": "No verification date or expiry on page"
+    },
+    {
+      "brand": "Kendra Scott",
+      "title": "Half off one item / BOGO / 15% email code etc.",
+      "url": "https://daily.slickdeals.net/stores/kendra-scott-coupon-code/",
+      "reason": "No verification date or expiry on page (only Buy More Save More kept)"
+    },
+    {
+      "brand": "Tello",
+      "title": "Extra 10% off eligible plans / student 50%",
+      "url": "https://daily.slickdeals.net/stores/tello-coupon/",
+      "reason": "Max 3 per brand not reached, but offers are conditional/unspecified; kept the two verified headline offers only"
     }
   ]
 }
