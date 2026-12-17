@@ -1,7 +1,7 @@
 {
   "source_name": "TickedCodes",
   "source_key": "tickedcodes",
-  "crawled_at": "2026-12-17T05:47:06Z",
+  "crawled_at": "2026-12-17T10:47:02Z",
   "kept": [
     {
       "brand": "Ulta Beauty",
@@ -409,25 +409,31 @@
       "brand": "Chewy",
       "title": "New customers: free eGift Card with $49+ (code WELCOME)",
       "url": "https://tickedcodes.com/coupons/chewy/",
-      "reason": "Brand cap/selection; source notes eGift value conflict ($25 vs $20)."
+      "reason": "Brand cap (3 kept); source notes conflicting eGift value ($25 vs $20)."
     },
     {
       "brand": "Clinique",
       "title": "Free shipping + 15% off one online order",
       "url": "https://tickedcodes.com/coupons/clinique/",
-      "reason": "Not selected; Clinique page fetched but 20-row target reached from other brands."
+      "reason": "Not selected; 20-row target reached; no expiry stated."
     },
     {
       "brand": "GNC",
       "title": "All deals",
       "url": "https://tickedcodes.com/coupons/gnc/",
-      "reason": "Not selected; checked date December 9, no stated expiry, 20-row target reached."
+      "reason": "Not selected; checked date Dec 9, no stated expiry; 20-row target reached."
     },
     {
-      "brand": "Bath & Body Works",
+      "brand": "HelloFresh",
       "title": "All deals",
-      "url": "https://tickedcodes.com/coupons/bath-and-body-works/",
-      "reason": "Not selected; no expiry stated, 20-row target reached."
+      "url": "https://tickedcodes.com/coupons/hellofresh/",
+      "reason": "Not selected; no expiry stated; 20-row target reached."
+    },
+    {
+      "brand": "DiscoverCars",
+      "title": "Save up to 70% on car rentals",
+      "url": "https://tickedcodes.com/coupons/discovercars/",
+      "reason": "Not selected; checked Dec 10, no expiry; 20-row target reached."
     }
   ]
 }
