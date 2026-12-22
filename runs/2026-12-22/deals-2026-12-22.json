@@ -393,7 +393,7 @@
     "source_url": "https://www.dealnews.com/Cruise-America-RV-Rentals-Black-Friday-Deals-25-off/22465156.html",
     "source_name": "DealNews",
     "external_id": "dealnews-cruiseamerica-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
   },
   {
@@ -413,7 +413,7 @@
     "source_url": "https://www.dealnews.com/Cruise-America-RV-Rental-Deal-Buy-4-Nights-Get-1-Free/22465169.html",
     "source_name": "DealNews",
     "external_id": "dealnews-cruiseamerica-02",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
   },
   {
@@ -429,10 +429,10 @@
     "industry": "carrental",
     "starts_at": "2026-12-22",
     "ends_at": "2027-01-03",
-    "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html",
+    "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html",
     "source_name": "DealNews",
     "external_id": "dealnews-rvshare-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/rvshare.com"
   },
   {
@@ -453,7 +453,7 @@
     "source_url": "https://www.dealnews.com/Walgreens-Christmas-Gifts-Sale-Up-to-20-off-free-shipping-w-35/22472853.html",
     "source_name": "DealNews",
     "external_id": "dealnews-walgreens-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
@@ -473,7 +473,7 @@
     "source_url": "https://www.dealnews.com/CVS-Holiday-Gift-Sets-Buy-1-get-50-off-2-nd-free-shipping-w-35/22526460.html",
     "source_name": "DealNews",
     "external_id": "dealnews-cvs-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/cvs.com"
   },
   {
@@ -494,29 +494,30 @@
     "source_url": "https://www.dealnews.com/Value-Gift-Sets-at-Sephora-for-Deals-from-11-free-shipping/22497762.html",
     "source_name": "DealNews",
     "external_id": "dealnews-sephora-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
     "business": {
-      "name": "Macy's",
-      "city": "New York",
-      "state": "NY",
-      "zip": "10001"
+      "name": "Uber Eats",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94158"
     },
-    "title": "Last Minute Gift Sale: men's cologne up to 80% off",
-    "description": "Today only: men's fragrance and grooming marked down, 264 items incl. gift sets. Free shipping with $39. Get code on source page.",
+    "title": "$10 off $20+ first order",
+    "description": "New Uber Eats customers: $10 off a first order of $20 or more with promo code eats15us1226. Valid Dec 1-31, 2026; limited to 9,000 uses; some exclusions may apply.",
     "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 80,
-    "industry": "cosmetic",
+    "discount_type": "amount",
+    "discount_value": 10,
+    "code": "eats15us1226",
+    "industry": "homefood",
     "starts_at": "2026-12-22",
-    "ends_at": "2026-12-22",
-    "source_url": "https://www.dealnews.com/Macys-Last-Minute-Gift-Sale-Mens-Cologne-Deals-Up-to-80-off-free-shipping-w-39/22526118.html",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-macys-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
-    "logo_url": "https://logo.clearbit.com/macys.com"
+    "external_id": "dealnews-ubereats-01",
+    "fetched_at": "2026-12-22T11:48:11Z",
+    "logo_url": "https://logo.clearbit.com/ubereats.com"
   },
   {
     "business": {
@@ -534,7 +535,7 @@
     "source_url": "https://www.dealnews.com/Anthropologie-Beauty-Gift-Sets-Up-to-30-off-free-shipping-w-50/22459116.html",
     "source_name": "DealNews",
     "external_id": "dealnews-anthropologie-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/anthropologie.com"
   },
   {
@@ -552,7 +553,7 @@
     "source_url": "https://www.dealnews.com/Lensmart-Affordable-Prescription-Glasses-Holiday-Sale-for-From-20-extra-20-off-BOGO-50-off-free-shipping-w-65/22485418.html",
     "source_name": "DealNews",
     "external_id": "dealnews-lensmart-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/lensmart.com"
   },
   {
@@ -568,10 +569,10 @@
     "industry": "health_other",
     "starts_at": "2026-12-22",
     "ends_at": "2026-12-26",
-    "source_url": "https://www.dealnews.com/We-Share-Health-Non-Profit-Healthcare-Membership-Up-to-60-off-extra-149-off/22519379.html",
+    "source_url": "https://www.dealnews.com/Save-Thousands-on-Healthcare-in-2027-149-off-free-shipping/22526658.html",
     "source_name": "DealNews",
     "external_id": "dealnews-wesharehealth-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/weshare.health"
   },
   {
@@ -590,7 +591,7 @@
     "source_url": "https://www.dealnews.com/Woot-Automotive-Deals-Market-Up-to-92-off-extra-10-off-free-shipping-w-Prime/22492989.html",
     "source_name": "DealNews",
     "external_id": "dealnews-woot-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/woot.com"
   },
   {
@@ -610,7 +611,7 @@
     "source_url": "https://www.dealnews.com/Walmart-Tire-Rollbacks-for-From-41-free-shipping-w-35/22467170.html",
     "source_name": "DealNews",
     "external_id": "dealnews-walmart-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/walmart.com"
   },
   {
@@ -631,7 +632,7 @@
     "source_url": "https://www.dealnews.com/Delta-Cyber-Monday-Flight-Deals-for-100-eCredit-w-eligible-flight/22455211.html",
     "source_name": "DealNews",
     "external_id": "dealnews-deltaairlines-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/delta.com"
   },
   {
@@ -651,7 +652,7 @@
     "source_url": "https://www.dealnews.com/Frontier-Airlines-2027-Go-Wild-Unlimited-Flight-Annual-Pass-for-399/22472703.html",
     "source_name": "DealNews",
     "external_id": "dealnews-frontierairlines-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/flyfrontier.com"
   },
   {
@@ -669,7 +670,7 @@
     "source_url": "https://www.dealnews.com/Booking-com-Late-Escape-End-of-Year-Hotel-Deals-15-off-or-more/22402852.html",
     "source_name": "DealNews",
     "external_id": "dealnews-bookingcom-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/booking.com"
   },
   {
@@ -691,7 +692,7 @@
     "source_url": "https://www.dealnews.com/s1881/Subway/21805841.html",
     "source_name": "DealNews",
     "external_id": "dealnews-subway-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/subway.com"
   },
   {
@@ -713,7 +714,7 @@
     "source_url": "https://www.dealnews.com/s1881/Subway/21805827.html",
     "source_name": "DealNews",
     "external_id": "dealnews-subway-02",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/subway.com"
   },
   {
@@ -733,7 +734,7 @@
     "source_url": "https://www.dealnews.com/Dominos-Mix-Match-Pizza-Deals-for-Any-Two-for-6-99-each/22505854.html",
     "source_name": "DealNews",
     "external_id": "dealnews-dominos-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/dominos.com"
   },
   {
@@ -753,7 +754,7 @@
     "source_url": "https://www.dealnews.com/Taco-Bell-Naked-Chicken-Chalupa-Combo-for-3-pickup-or-delivery-available/22462568.html",
     "source_name": "DealNews",
     "external_id": "dealnews-tacobell-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/tacobell.com"
   },
   {
@@ -772,7 +773,7 @@
     "source_url": "https://www.dealnews.com/Red-Lobster-Feast-Four-Me-for-13-dine-in-only/22481720.html",
     "source_name": "DealNews",
     "external_id": "dealnews-redlobster-01",
-    "fetched_at": "2026-12-22T06:48:02Z",
+    "fetched_at": "2026-12-22T11:48:11Z",
     "logo_url": "https://logo.clearbit.com/redlobster.com"
   },
   {
@@ -793,7 +794,7 @@
     "source_url": "https://daily.slickdeals.net/stores/valvoline-coupons/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-valvoline-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/valvoline.com"
   },
   {
@@ -814,7 +815,7 @@
     "source_url": "https://daily.slickdeals.net/stores/valvoline-coupons/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-valvoline-02",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/valvoline.com"
   },
   {
@@ -835,7 +836,7 @@
     "source_url": "https://daily.slickdeals.net/stores/valvoline-coupons/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-valvoline-03",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/valvoline.com"
   },
   {
@@ -854,7 +855,7 @@
     "source_url": "https://daily.slickdeals.net/stores/sephora-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-sephora-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
@@ -871,7 +872,7 @@
     "source_url": "https://daily.slickdeals.net/stores/booking-com-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-bookingcom-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/booking.com"
   },
   {
@@ -888,7 +889,24 @@
     "source_url": "https://daily.slickdeals.net/stores/booking-com-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-bookingcom-02",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
+    "logo_url": "https://logo.clearbit.com/booking.com"
+  },
+  {
+    "business": {
+      "name": "Booking.com"
+    },
+    "title": "Cruise last-minute bonus: up to $100 back",
+    "description": "Book a cruise (Carnival, Royal Caribbean, Norwegian, Celebrity, Holland America, Princess or MSC) departing within 21 days and earn up to $100 back to the card used for final payment, posted 6-8 weeks after sailing. Amount depends on room category and sailing length (3-6 nights: $25 balcony, $50 suite). Get code on source page.",
+    "availability": "Online",
+    "discount_type": "amount",
+    "discount_value": 100,
+    "industry": "travel_other",
+    "starts_at": "2026-12-22",
+    "source_url": "https://daily.slickdeals.net/stores/booking-com-promo-codes/",
+    "source_name": "Slickdeals",
+    "external_id": "slickdeals-bookingcom-03",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/booking.com"
   },
   {
@@ -910,7 +928,7 @@
     "source_url": "https://daily.slickdeals.net/stores/target-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-target-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/target.com"
   },
   {
@@ -932,7 +950,7 @@
     "source_url": "https://daily.slickdeals.net/stores/target-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-target-02",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/target.com"
   },
   {
@@ -954,7 +972,7 @@
     "source_url": "https://daily.slickdeals.net/stores/target-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-target-03",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/target.com"
   },
   {
@@ -976,7 +994,7 @@
     "source_url": "https://daily.slickdeals.net/stores/the-home-depot-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-thehomedepot-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/homedepot.com"
   },
   {
@@ -997,7 +1015,7 @@
     "source_url": "https://daily.slickdeals.net/stores/the-home-depot-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-thehomedepot-02",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/homedepot.com"
   },
   {
@@ -1019,7 +1037,7 @@
     "source_url": "https://daily.slickdeals.net/stores/samsung-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-samsung-01",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/samsung.com"
   },
   {
@@ -1041,7 +1059,7 @@
     "source_url": "https://daily.slickdeals.net/stores/samsung-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-samsung-02",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/samsung.com"
   },
   {
@@ -1063,7 +1081,7 @@
     "source_url": "https://daily.slickdeals.net/stores/samsung-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-samsung-03",
-    "fetched_at": "2026-12-22T06:30:00Z",
+    "fetched_at": "2026-12-22T11:46:50Z",
     "logo_url": "https://logo.clearbit.com/samsung.com"
   },
   {

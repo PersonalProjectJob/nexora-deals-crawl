@@ -1,7 +1,7 @@
 {
   "source_name": "DealNews",
   "source_key": "dealnews",
-  "crawled_at": "2026-12-22T06:48:02Z",
+  "crawled_at": "2026-12-22T11:48:11Z",
   "kept": [
     {
       "brand": "Cruise America",
@@ -59,7 +59,7 @@
       "code": "NEWYEAR100",
       "industry": "carrental",
       "ends_at": "2027-01-03",
-      "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html",
+      "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html",
       "no_detail_link_reason": "",
       "source_checked_label": "Verified 2 days ago"
     },
@@ -101,7 +101,7 @@
       "ends_at": "",
       "source_url": "https://www.dealnews.com/CVS-Holiday-Gift-Sets-Buy-1-get-50-off-2-nd-free-shipping-w-35/22526460.html",
       "no_detail_link_reason": "",
-      "source_checked_label": "Verified 13 hrs ago"
+      "source_checked_label": "Verified 18 hrs ago"
     },
     {
       "brand": "Sephora",
@@ -124,24 +124,24 @@
       "source_checked_label": "Verified 1 wk ago"
     },
     {
-      "brand": "Macy's",
-      "brand_domain": "macys.com",
+      "brand": "Uber Eats",
+      "brand_domain": "ubereats.com",
       "business_street": "",
-      "business_city": "New York",
-      "business_state": "NY",
-      "business_zip": "10001",
-      "title": "Last Minute Gift Sale: men's cologne up to 80% off",
-      "description": "Today only: men's fragrance and grooming marked down, 264 items incl. gift sets. Free shipping with $39.",
+      "business_city": "San Francisco",
+      "business_state": "CA",
+      "business_zip": "94158",
+      "title": "$10 off $20+ first order",
+      "description": "New Uber Eats customers: $10 off a first order of $20 or more with promo code eats15us1226. Valid Dec 1-31, 2026; limited to 9,000 uses; some exclusions may apply.",
       "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 80,
+      "discount_type": "amount",
+      "discount_value": 10,
       "discount_label": "",
-      "code": "",
-      "industry": "cosmetic",
-      "ends_at": "2026-12-22",
-      "source_url": "https://www.dealnews.com/Macys-Last-Minute-Gift-Sale-Mens-Cologne-Deals-Up-to-80-off-free-shipping-w-39/22526118.html",
+      "code": "eats15us1226",
+      "industry": "homefood",
+      "ends_at": "2026-12-31",
+      "source_url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html",
       "no_detail_link_reason": "",
-      "source_checked_label": "Verified 12 hrs ago"
+      "source_checked_label": "Verified Dec 4, 2026"
     },
     {
       "brand": "Anthropologie",
@@ -199,9 +199,9 @@
       "code": "SANTADEAL",
       "industry": "health_other",
       "ends_at": "2026-12-26",
-      "source_url": "https://www.dealnews.com/We-Share-Health-Non-Profit-Healthcare-Membership-Up-to-60-off-extra-149-off/22519379.html",
+      "source_url": "https://www.dealnews.com/Save-Thousands-on-Healthcare-in-2027-149-off-free-shipping/22526658.html",
       "no_detail_link_reason": "",
-      "source_checked_label": "Verified 2 days ago"
+      "source_checked_label": "Verified 5 hrs ago"
     },
     {
       "brand": "Woot",
@@ -241,7 +241,7 @@
       "ends_at": "",
       "source_url": "https://www.dealnews.com/Walmart-Tire-Rollbacks-for-From-41-free-shipping-w-35/22467170.html",
       "no_detail_link_reason": "",
-      "source_checked_label": "Verified 2 days ago"
+      "source_checked_label": "Verified 3 days ago"
     },
     {
       "brand": "Delta Air Lines",
@@ -439,7 +439,7 @@
       "brand": "RVshare",
       "title": "$100 off $650+ (DNDEC100)",
       "url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html",
-      "reason": "Same detail URL as the kept $600+ NEWYEAR100 deal (newer version); not duplicated"
+      "reason": "Separate DNDEC100 $650+ listing (22472487) ends Dec 31; NEWYEAR100 listing (22477011) kept instead to stay within brand cap"
     },
     {
       "brand": "Chipotle",
@@ -464,6 +464,30 @@
       "title": "Other promo-code listings (FL699, BOGO1, 1699FL, SUB599, ...)",
       "url": "https://www.dealnews.com/c213/Home-Garden/Food-Drink/s1881/Subway/",
       "reason": "Brand cap (max 3) and several share ambiguous detail URLs"
+    },
+    {
+      "brand": "Macy's",
+      "title": "Last Minute Gift Sale: men's cologne up to 80% off",
+      "url": "https://www.dealnews.com/Macys-Last-Minute-Gift-Sale-Mens-Cologne-Deals-Up-to-80-off-free-shipping-w-39/22526118.html",
+      "reason": "Not present on any page fetched this run; could not be re-verified, replaced by Uber Eats"
+    },
+    {
+      "brand": "Southwest Airlines",
+      "title": "Winter fares from $59",
+      "url": "https://www.dealnews.com/Southwest-Airlines-Winter-Fares-Deals-for-One-way-from-59/22375606.html",
+      "reason": "Book-by date Nov 12 passed"
+    },
+    {
+      "brand": "Wingstop",
+      "title": "30 wings for $30 on Thursdays",
+      "url": "https://www.dealnews.com/c213/Home-Garden/Food-Drink/s60981/Wingstop/",
+      "reason": "Verified Oct 2026 only, no expiry shown; page-level link only"
+    },
+    {
+      "brand": "Tesla",
+      "title": "FSD 1 month free trial",
+      "url": "https://www.dealnews.com/Tesla-Full-Self-Driving-Supervised-1-month-free-trial/22464429.html",
+      "reason": "Referral-link software trial; no matching industry code"
     }
   ]
 }
