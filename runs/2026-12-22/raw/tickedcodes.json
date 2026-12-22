@@ -1,7 +1,7 @@
 {
   "source_name": "TickedCodes",
   "source_key": "tickedcodes",
-  "crawled_at": "2026-12-22T15:47:12Z",
+  "crawled_at": "2026-12-22T20:47:12Z",
   "kept": [
     {
       "brand": "Ulta Beauty",
@@ -20,7 +20,7 @@
       "industry": "cosmetic",
       "ends_at": "2026-12-24",
       "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -40,7 +40,7 @@
       "industry": "cosmetic",
       "ends_at": "2026-12-26",
       "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -60,7 +60,7 @@
       "industry": "cosmetic",
       "ends_at": "2026-12-31",
       "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -71,7 +71,7 @@
       "business_state": "CA",
       "business_zip": "",
       "title": "Free Same-Day Delivery",
-      "description": "Same-Day Delivery orders; until 12/24 at 12pm PT; terms apply.",
+      "description": "Same-Day Delivery orders; until 12/24 at 12pm PT; terms apply. Expires within 4 days: recheck before posting.",
       "availability": "Online",
       "discount_type": "text",
       "discount_value": "",
@@ -80,8 +80,8 @@
       "industry": "cosmetic",
       "ends_at": "2026-12-24",
       "source_url": "https://tickedcodes.com/coupons/sephora/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
-      "source_checked_label": "Checked on sephora.com, December 11, 2026"
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
+      "source_checked_label": "Checked December 11, 2026"
     },
     {
       "brand": "Sephora",
@@ -90,17 +90,17 @@
       "business_city": "San Francisco",
       "business_state": "CA",
       "business_zip": "",
-      "title": "Free shipping for Beauty Insiders",
-      "description": "Sign in or join Beauty Insider (free); no code needed; exclusions apply.",
-      "availability": "Online",
+      "title": "Buy 3, get 1 free on select Sephora Collection face sheet masks",
+      "description": "In store and online; exclusions apply. No code needed.",
+      "availability": "In store and online",
       "discount_type": "text",
       "discount_value": "",
-      "discount_label": "Free shipping for Beauty Insiders",
+      "discount_label": "Buy 3, get 1 free on select face sheet masks",
       "code": "",
       "industry": "cosmetic",
-      "ends_at": "",
+      "ends_at": "2027-12-31",
       "source_url": "https://tickedcodes.com/coupons/sephora/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -111,7 +111,7 @@
       "business_state": "CA",
       "business_zip": "",
       "title": "25% off your first purchase with a new Sephora credit card",
-      "description": "When you open and use the card; exclusions apply.",
+      "description": "When you open and use the card; exclusions apply. No code needed.",
       "availability": "In store and online",
       "discount_type": "percent",
       "discount_value": 25,
@@ -120,14 +120,14 @@
       "industry": "cosmetic",
       "ends_at": "2026-12-31",
       "source_url": "https://tickedcodes.com/coupons/sephora/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
       "brand": "Chewy",
       "brand_domain": "chewy.com",
       "business_street": "",
-      "business_city": "Plantation",
+      "business_city": "",
       "business_state": "FL",
       "business_zip": "",
       "title": "New customers: free eGift Card with $49+ order",
@@ -140,34 +140,34 @@
       "industry": "pet",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/chewy/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
       "brand": "Chewy",
       "brand_domain": "chewy.com",
       "business_street": "",
-      "business_city": "Plantation",
+      "business_city": "",
       "business_state": "FL",
       "business_zip": "",
-      "title": "Up to 40% off select toys, beds and more",
-      "description": "Select marked items; no code needed.",
+      "title": "50% off Frisco holiday toys",
+      "description": "Select Frisco holiday toys; no code needed.",
       "availability": "Online",
       "discount_type": "percent",
-      "discount_value": 40,
+      "discount_value": 50,
       "discount_label": "",
       "code": "",
       "industry": "pet",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/chewy/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
       "brand": "Chewy",
       "brand_domain": "chewy.com",
       "business_street": "",
-      "business_city": "Plantation",
+      "business_city": "",
       "business_state": "FL",
       "business_zip": "",
       "title": "Save 35% on your first Autoship order",
@@ -180,7 +180,7 @@
       "industry": "pet",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/chewy/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -200,7 +200,7 @@
       "industry": "auto_other",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/autozone/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -210,17 +210,17 @@
       "business_city": "Memphis",
       "business_state": "TN",
       "business_zip": "",
-      "title": "Free Duralast Gold brake pads when you buy 2 Duralast Gold brake rotors",
+      "title": "Free Duralast Gold brake pads with 2 Duralast Gold brake rotors",
       "description": "Add items to cart to see deal; no code needed.",
       "availability": "In store and online",
       "discount_type": "text",
       "discount_value": "",
-      "discount_label": "Free brake pads with 2 rotors",
+      "discount_label": "Free Duralast Gold brake pads when you buy 2 rotors",
       "code": "",
       "industry": "auto_other",
       "ends_at": "2026-12-28",
       "source_url": "https://tickedcodes.com/coupons/autozone/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -240,7 +240,7 @@
       "industry": "auto_other",
       "ends_at": "2026-12-28",
       "source_url": "https://tickedcodes.com/coupons/autozone/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -250,17 +250,17 @@
       "business_city": "Raleigh",
       "business_state": "NC",
       "business_zip": "",
-      "title": "10% off with no minimum, 20% off $100+",
-      "description": "Online orders sitewide; exclusions apply (see the site's terms); online only.",
+      "title": "10% off, or 20% off $100+, online orders",
+      "description": "Online orders sitewide; 10% off with no minimum, 20% off $100+; exclusions apply.",
       "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "10% off, 20% off $100+",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "discount_label": "",
       "code": "WINTER10",
       "industry": "auto_other",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -273,14 +273,14 @@
       "title": "Save up to 80% on clearance items",
       "description": "While supplies last.",
       "availability": "In store and online",
-      "discount_type": "percent",
-      "discount_value": 80,
-      "discount_label": "",
+      "discount_type": "text",
+      "discount_value": "",
+      "discount_label": "Up to 80% off clearance",
       "code": "",
       "industry": "auto_other",
       "ends_at": "2027-01-03",
       "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -290,17 +290,17 @@
       "business_city": "Raleigh",
       "business_state": "NC",
       "business_zip": "",
-      "title": "Free Carquest brake pads when you buy 2 Carquest rotors",
-      "description": "Add items to cart to see sale price.",
+      "title": "Save 25% on select DieHard tools",
+      "description": "While supplies last.",
       "availability": "In store and online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "Free brake pads with 2 rotors",
+      "discount_type": "percent",
+      "discount_value": 25,
+      "discount_label": "",
       "code": "",
       "industry": "auto_other",
       "ends_at": "2027-01-03",
       "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -312,35 +312,15 @@
       "business_zip": "",
       "title": "Up to 20% off select hotels",
       "description": "Book in the Expedia app; logged-in app users; blackout periods and minimum stays may apply.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 20,
-      "discount_label": "",
+      "availability": "Online (app)",
+      "discount_type": "text",
+      "discount_value": "",
+      "discount_label": "Up to 20% off select hotels",
       "code": "",
       "industry": "hotel",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/expedia/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
-      "source_checked_label": "Checked December 11, 2026"
-    },
-    {
-      "brand": "Expedia",
-      "brand_domain": "expedia.com",
-      "business_street": "",
-      "business_city": "Seattle",
-      "business_state": "WA",
-      "business_zip": "",
-      "title": "Member Prices: members save up to 40%",
-      "description": "One Key members and logged-in Expedia app users; sign in or join free; member-only rates marked with a yellow price tag.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 40,
-      "discount_label": "",
-      "code": "",
-      "industry": "hotel",
-      "ends_at": "",
-      "source_url": "https://tickedcodes.com/coupons/expedia/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -360,7 +340,27 @@
       "industry": "tour",
       "ends_at": "",
       "source_url": "https://tickedcodes.com/coupons/expedia/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
+      "source_checked_label": "Checked December 11, 2026"
+    },
+    {
+      "brand": "Expedia",
+      "brand_domain": "expedia.com",
+      "business_street": "",
+      "business_city": "Seattle",
+      "business_state": "WA",
+      "business_zip": "",
+      "title": "Member Prices: members save up to 40%",
+      "description": "One Key members and logged-in Expedia app users; sign in or join free; member-only rates marked with a yellow price tag.",
+      "availability": "Online",
+      "discount_type": "text",
+      "discount_value": "",
+      "discount_label": "Members save up to 40%",
+      "code": "",
+      "industry": "travel_other",
+      "ends_at": "",
+      "source_url": "https://tickedcodes.com/coupons/expedia/",
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
       "source_checked_label": "Checked December 11, 2026"
     },
     {
@@ -371,7 +371,7 @@
       "business_state": "IL",
       "business_zip": "60015",
       "title": "Extra 20% off $50+ sitewide",
-      "description": "Minimum $50; eligible items on Walgreens.com. Excludes clearance, photo orders, alcohol, dairy, refrigerated and frozen food, contact lenses, pharmacy, taxes and shipping. 1 use per order, 3 uses per account; select items.",
+      "description": "$50 minimum; eligible items on Walgreens.com; excludes clearance, photo, alcohol, dairy, refrigerated/frozen food, contact lenses, pharmacy, taxes and shipping; 1 use per order, 3 per account.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -380,8 +380,8 @@
       "industry": "pharm",
       "ends_at": "2026-12-26",
       "source_url": "https://tickedcodes.com/coupons/walgreens/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
-      "source_checked_label": "Checked on walgreens.com December 11, 2026"
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
+      "source_checked_label": "Checked December 11, 2026"
     },
     {
       "brand": "Walgreens",
@@ -390,38 +390,38 @@
       "business_city": "Deerfield",
       "business_state": "IL",
       "business_zip": "60015",
-      "title": "Extra 15% off $40+ sitewide",
-      "description": "Minimum $40; eligible items on Walgreens.com. Excludes clearance, photo orders, alcohol, dairy, refrigerated and frozen food, contact lenses, pharmacy, taxes and shipping. 1 use per order, 3 uses per account; select items.",
+      "title": "30% off contact lenses",
+      "description": "Ship to Home orders on Walgreens.com; valid prescription required; excludes solutions, accessories and taxes; 1 use per order, 1 per account; not available in PR.",
       "availability": "Online",
       "discount_type": "percent",
-      "discount_value": 15,
+      "discount_value": 30,
       "discount_label": "",
-      "code": "GIFT15",
+      "code": "DEAL30",
       "industry": "pharm",
-      "ends_at": "2026-12-26",
+      "ends_at": "2026-12-31",
       "source_url": "https://tickedcodes.com/coupons/walgreens/",
-      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed in a table on the brand page.",
-      "source_checked_label": "Checked on walgreens.com December 11, 2026"
+      "no_detail_link_reason": "TickedCodes exposes no per-deal URL; deals are listed on the brand page.",
+      "source_checked_label": "Checked December 11, 2026"
     }
   ],
   "skipped": [
     {
-      "brand": "Priceline",
-      "title": "Disney Resorts Collection up to 20% off",
-      "url": "https://tickedcodes.com/coupons/priceline/",
-      "reason": "Brand cap (page fetched; not needed to reach target of 20)"
-    },
-    {
       "brand": "Ulta Beauty",
       "title": "10% off text alerts",
       "url": "https://tickedcodes.com/coupons/ulta-beauty/",
-      "reason": "Brand cap 3; code sent by text, not shown"
+      "reason": "Code sent by text, not shown on page"
     },
     {
-      "brand": "GNC / Bath & Body Works",
-      "title": "all",
-      "url": "https://tickedcodes.com/coupons/gnc/",
-      "reason": "Fetched but not parsed; target of 20 reached"
+      "brand": "Walgreens",
+      "title": "10 other codes",
+      "url": "https://tickedcodes.com/coupons/walgreens/",
+      "reason": "Brand cap 3"
+    },
+    {
+      "brand": "Other brands",
+      "title": "Gnc, Bath & Body Works, Lowes, Priceline, iHerb",
+      "url": "https://tickedcodes.com/",
+      "reason": "Pages fetched but not needed; target of 20 reached with brand cap"
     }
   ]
 }
