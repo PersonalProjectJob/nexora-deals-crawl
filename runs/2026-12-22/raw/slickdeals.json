@@ -1,7 +1,7 @@
 {
   "source_name": "Slickdeals",
   "source_key": "slickdeals",
-  "crawled_at": "2026-12-22T16:48:00Z",
+  "crawled_at": "2026-12-22T21:47:31Z",
   "kept": [
     {
       "brand": "Valvoline",
@@ -289,91 +289,91 @@
       "brand": "Sephora",
       "title": "Codes FORFRIENDS / KBEAUTY / HEATBOUNCE",
       "url": "https://daily.slickdeals.net/stores/sephora-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Sephora",
-      "title": "10% off text alerts; credit card 25% off; auto-replenish",
+      "title": "Text alerts 10%; credit card 25%; auto-replenish up to 30%",
       "url": "https://daily.slickdeals.net/stores/sephora-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item (and code not shown)"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Valvoline",
-      "title": "Free shipping $99+, Buy More Save More, Subscribe & Save, $15 off $75 email signup",
+      "title": "Free shipping $99+, Buy More Save More, Subscribe & Save, 20% off services",
       "url": "https://daily.slickdeals.net/stores/valvoline-coupons/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Booking.com",
-      "title": "Genius loyalty, Genius Visa card, Cyber Monday up-to-40%",
+      "title": "Genius loyalty, Genius Visa card, vacation packages",
       "url": "https://daily.slickdeals.net/stores/booking-com-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Uber Eats",
-      "title": "All offers (Uber One trial, referral, student)",
+      "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/uber-eats-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Macy's",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/macys-promo-code/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Michael Kors",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/michael-kors-coupon-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Dell",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/dell-coupon-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Newegg",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/newegg-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Hulu",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/hulu-promo-code/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
-    },
-    {
-      "brand": "Temu",
-      "title": "All offers",
-      "url": "https://daily.slickdeals.net/stores/temu-coupon-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "NordVPN",
       "title": "All offers",
       "url": "https://daily.slickdeals.net/stores/nordvpn-coupons/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
+    },
+    {
+      "brand": "Temu",
+      "title": "New app user coupon bundles",
+      "url": "https://daily.slickdeals.net/stores/temu-coupon-codes/",
+      "reason": "Only per-user 24h expiry after claiming ('expires in 24 hours'); no verified date or running expiry for the deal itself"
     },
     {
       "brand": "Samsung",
-      "title": "Other codes BESPOKE4DOOR200, L6OOHZXYO4, UPGRADE",
+      "title": "Codes BESPOKE4DOOR200, L6OOHZXYO4, UPGRADE",
       "url": "https://daily.slickdeals.net/stores/samsung-promo-codes/",
       "reason": "Max 3 per brand"
     },
     {
       "brand": "Home Depot",
-      "title": "Other Home Depot promo codes ('three codes' stated, only SAMPLESAVE10 listed)",
+      "title": "Other promo codes / email signup coupons ($5, 10%)",
       "url": "https://daily.slickdeals.net/stores/the-home-depot-promo-codes/",
-      "reason": "No 'verified/active as of' label or expiry shown for this item"
+      "reason": "No 'verified/active as of' label or running expiry shown for this item"
     },
     {
       "brand": "Target",
-      "title": "Cyber Monday / SAVENOW25 duplicate note",
+      "title": "Code 10OFF is kept; other Target offers (Circle, Cyber Monday note)",
       "url": "https://daily.slickdeals.net/stores/target-promo-code/",
-      "reason": "Duplicate of kept row"
+      "reason": "Duplicate of kept row or no verified label"
     }
   ]
 }
