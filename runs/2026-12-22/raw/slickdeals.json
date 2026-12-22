@@ -1,0 +1,44 @@
+{
+  "source_name": "Slickdeals",
+  "source_key": "slickdeals",
+  "crawled_at": "2026-12-22T00:46:38Z",
+  "kept": [],
+  "skipped": [
+    {
+      "brand": "VistaPrint",
+      "title": "All store-page deals",
+      "url": "https://daily.slickdeals.net/stores/vistaprint-coupon/",
+      "reason": "No verified/active-as-of date or running expiry shown; page only has article byline date (Dec 21, 2026) and 'prices and offers can change' disclaimer"
+    },
+    {
+      "brand": "TaskRabbit",
+      "title": "All store-page deals",
+      "url": "https://daily.slickdeals.net/stores/taskrabbit-promo-code/",
+      "reason": "No verified/active-as-of date or running expiry shown; page only has article byline date (Dec 21, 2026) and 'prices and offers can change' disclaimer"
+    },
+    {
+      "brand": "Staples",
+      "title": "All store-page deals",
+      "url": "https://daily.slickdeals.net/stores/staples-printing-coupon/",
+      "reason": "No verified/active-as-of date or running expiry shown; page only has article byline date (Dec 21, 2026) and 'prices and offers can change' disclaimer"
+    },
+    {
+      "brand": "xTool",
+      "title": "All store-page deals",
+      "url": "https://daily.slickdeals.net/stores/xtool-discount-code/",
+      "reason": "No verified/active-as-of date or running expiry shown; page only has article byline date (Dec 21, 2026) and 'prices and offers can change' disclaimer"
+    },
+    {
+      "brand": "Factor",
+      "title": "All store-page deals",
+      "url": "https://daily.slickdeals.net/stores/factor75-promo-code/",
+      "reason": "No verified/active-as-of date or running expiry shown; page only has article byline date (Dec 21, 2026) and 'prices and offers can change' disclaimer"
+    },
+    {
+      "brand": "",
+      "title": "Remaining store pages (not fetched)",
+      "url": "https://daily.slickdeals.net/stores/",
+      "reason": "Fetched store pages and the stores index show the same template with no verified/active-as-of date or expiry, so remaining store pages were not fetched; no deals can be kept under the brief's verification rule"
+    }
+  ]
+}
