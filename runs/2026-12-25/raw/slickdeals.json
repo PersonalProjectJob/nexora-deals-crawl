@@ -1,7 +1,7 @@
 {
   "source_name": "Slickdeals",
   "source_key": "slickdeals",
-  "crawled_at": "2026-12-25T10:47:51Z",
+  "crawled_at": "2026-12-25T15:48:02Z",
   "kept": [
     {
       "brand": "Chewy",
@@ -31,7 +31,7 @@
       "business_state": "FL",
       "business_zip": "33322",
       "title": "20% off select pet items for members (BDAY20)",
-      "description": "Code BDAY20: 20% off select pet items for members, through Dec. 31.",
+      "description": "Code BDAY20: 20% off select pet items for members.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -41,7 +41,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/chewy-promo-code/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
+      "source_checked_label": "Through Dec. 31 (Slickdeals Chewy page, Dec 2026)"
     },
     {
       "brand": "Avis",
@@ -51,17 +51,17 @@
       "business_state": "NJ",
       "business_zip": "07054",
       "title": "Free one-class car upgrade (UUWA036)",
-      "description": "Coupon UUWA036: one-time, one-class upgrade. Book at least 24 hours ahead for a rental starting on or before Dec. 31, 2026; applied at pickup, subject to availability. One coupon code plus one AWD number per booking.",
+      "description": "Code UUWA036: one-time, one-class upgrade. Book at least 24 hours ahead for a rental starting on or before Dec. 31, 2026; intermediate SUVs (group F) excluded; applied at pickup subject to availability.",
       "availability": "Online",
       "discount_type": "text",
       "discount_value": "",
-      "discount_label": "Free one-class upgrade",
+      "discount_label": "Free one-class car upgrade",
       "code": "UUWA036",
       "industry": "carrental",
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running: rentals starting on or before Dec. 31, 2026"
+      "source_checked_label": "Rentals starting on or before Dec. 31, 2026"
     },
     {
       "brand": "Avis",
@@ -70,38 +70,38 @@
       "business_city": "Parsippany",
       "business_state": "NJ",
       "business_zip": "07054",
-      "title": "Up to 10% off local rentals (AWD K348200)",
-      "description": "AWD number K348200 at checkout: up to 10% off local Avis rentals, no minimum length; valid on rentals starting on or before Dec. 31, 2026.",
+      "title": "25% off + 5% donated to Susan G. Komen (AWD A349300)",
+      "description": "AWD number A349300: 25% off (35% in October and December per source) and Avis donates 5% of rental cost. Participating locations; valid through Dec. 31, 2026.",
       "availability": "Online",
       "discount_type": "percent",
-      "discount_value": 10,
-      "discount_label": "",
-      "code": "K348200",
-      "industry": "carrental",
-      "ends_at": "2026-12-31",
-      "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
-      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running: rentals starting on or before Dec. 31, 2026"
-    },
-    {
-      "brand": "Avis",
-      "brand_domain": "avis.com",
-      "business_street": "6 Sylvan Way",
-      "business_city": "Parsippany",
-      "business_state": "NJ",
-      "business_zip": "07054",
-      "title": "35% off in December + Komen donation (AWD A349300)",
-      "description": "AWD number A349300: 25% off (35% in October and December), Avis donates to Susan G. Komen. Valid through Dec. 31, 2026 at participating locations.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 35,
+      "discount_value": 25,
       "discount_label": "",
       "code": "A349300",
       "industry": "carrental",
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: valid through Dec. 31, 2026"
+      "source_checked_label": "Valid through Dec. 31, 2026"
+    },
+    {
+      "brand": "Avis",
+      "brand_domain": "avis.com",
+      "business_street": "6 Sylvan Way",
+      "business_city": "Parsippany",
+      "business_state": "NJ",
+      "business_zip": "07054",
+      "title": "Up to 35% off Pay Now rates + Make-A-Wish donation (AWD H749900)",
+      "description": "AWD number H749900: up to 35% off Pay Now rates and Avis donates 5% of rental cost. Participating locations; valid through Dec. 31, 2026.",
+      "availability": "Online",
+      "discount_type": "percent",
+      "discount_value": 35,
+      "discount_label": "",
+      "code": "H749900",
+      "industry": "carrental",
+      "ends_at": "2026-12-31",
+      "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
+      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
+      "source_checked_label": "Valid through Dec. 31, 2026"
     },
     {
       "brand": "Priceline",
@@ -111,7 +111,7 @@
       "business_state": "CT",
       "business_zip": "06854",
       "title": "25% off hotel stays over $400 (TTDISNEY25)",
-      "description": "Code TTDISNEY25: 25% off hotel stays over $400 through Dec. 31, 2026.",
+      "description": "Code TTDISNEY25: 25% off hotel stays over $400, through Dec. 31, 2026.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 25,
@@ -121,7 +121,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/priceline-promo-code/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31, 2026"
+      "source_checked_label": "Through Dec. 31, 2026"
     },
     {
       "brand": "BoxLunch",
@@ -130,18 +130,18 @@
       "business_city": "City of Industry",
       "business_state": "CA",
       "business_zip": "91748",
-      "title": "Up to 50% off select items",
+      "title": "Up to 50% off select sale items",
       "description": "Up to 50% off select items through Dec. 28. No code listed.",
       "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "Up to 50% off select items",
+      "discount_type": "percent",
+      "discount_value": 50,
+      "discount_label": "",
       "code": "",
       "industry": "shop_other",
       "ends_at": "2026-12-28",
       "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 28"
+      "source_checked_label": "Through Dec. 28 (Slickdeals BoxLunch page, Dec 2026)"
     },
     {
       "brand": "BoxLunch",
@@ -150,38 +150,18 @@
       "business_city": "City of Industry",
       "business_state": "CA",
       "business_zip": "91748",
-      "title": "$10 bonus card with $50 e-gift card",
-      "description": "$10 bonus card with any $50 e-gift card purchase through Dec. 26.",
+      "title": "$10 bonus card with $50 e-gift card purchase",
+      "description": "Get a $10 bonus card with any $50 e-gift card purchase through Dec. 26.",
       "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "$10 bonus card with $50 e-gift card",
+      "discount_type": "amount",
+      "discount_value": 10,
+      "discount_label": "",
       "code": "",
       "industry": "shop_other",
       "ends_at": "2026-12-26",
       "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 26"
-    },
-    {
-      "brand": "BoxLunch",
-      "brand_domain": "boxlunch.com",
-      "business_street": "",
-      "business_city": "City of Industry",
-      "business_state": "CA",
-      "business_zip": "91748",
-      "title": "$10 Disney tote bag with qualifying purchase",
-      "description": "$10 Disney tote bag with qualifying purchases through Dec. 25, 2026 (ends today).",
-      "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "$10 Disney tote with qualifying purchase",
-      "code": "",
-      "industry": "shop_other",
-      "ends_at": "2026-12-25",
-      "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
-      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 25, 2026"
+      "source_checked_label": "Through Dec. 26 (Slickdeals BoxLunch page, Dec 2026)"
     },
     {
       "brand": "AirDoctor",
@@ -191,17 +171,17 @@
       "business_state": "",
       "business_zip": "",
       "title": "Up to $599 off select purifiers (Holiday Purifier Deals)",
-      "description": "Holiday Purifier Deals through Dec. 26, 2026. Applies automatically at checkout, no code required.",
+      "description": "Up to $599 off select air purifiers during Holiday Purifier Deals, through Dec. 26, 2026. Applies automatically, no code.",
       "availability": "Online",
-      "discount_type": "text",
-      "discount_value": "",
-      "discount_label": "Up to $599 off select air purifiers",
+      "discount_type": "amount",
+      "discount_value": 599,
+      "discount_label": "",
       "code": "",
       "industry": "furniture",
       "ends_at": "2026-12-26",
       "source_url": "https://daily.slickdeals.net/stores/airdoctor-discount-code/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 26, 2026"
+      "source_checked_label": "Through Dec. 26, 2026"
     },
     {
       "brand": "AirDoctor",
@@ -211,7 +191,7 @@
       "business_state": "",
       "business_zip": "",
       "title": "25% off premium air purifiers and filters",
-      "description": "Applies automatically at checkout, no code required.",
+      "description": "25% off premium air purifiers and filters. Applies automatically at checkout, no code required.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 25,
@@ -241,7 +221,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/dyson-promo-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
+      "source_checked_label": "Through Dec. 31 (Slickdeals Dyson page, Dec 2026)"
     },
     {
       "brand": "LegalZoom",
@@ -251,7 +231,7 @@
       "business_state": "",
       "business_zip": "",
       "title": "20% off Pro and Premium estate plans (CART20)",
-      "description": "Code CART20: 20% off Pro and Premium estate plans through Dec. 31.",
+      "description": "Code CART20: 20% off Pro and Premium estate plans, through Dec. 31.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -261,7 +241,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/legalzoom-promo-code/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
+      "source_checked_label": "Through Dec. 31 (Slickdeals LegalZoom page, Dec 2026)"
     },
     {
       "brand": "Lenovo",
@@ -271,7 +251,7 @@
       "business_state": "NC",
       "business_zip": "27560",
       "title": "Extra 20% off Lenovo Outlet tech (OUTLET20)",
-      "description": "Code OUTLET20: extra 20% off Lenovo Outlet tech through Dec. 31; one code per order.",
+      "description": "Code OUTLET20: extra 20% off Lenovo Outlet tech through Dec. 31. One code per order.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -281,7 +261,27 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/lenovo-promo-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
+      "source_checked_label": "Through Dec. 31 (Slickdeals Lenovo page, Dec 2026)"
+    },
+    {
+      "brand": "Paramount+",
+      "brand_domain": "paramountplus.com",
+      "business_street": "",
+      "business_city": "",
+      "business_state": "",
+      "business_zip": "",
+      "title": "50% off first year of annual plan (SAVEANNUAL50)",
+      "description": "Code SAVEANNUAL50: 50% off first year of an annual plan (Premium $69.99, Essential $44.99), then renews at regular price. Source says it runs through the end of the year.",
+      "availability": "Online",
+      "discount_type": "percent",
+      "discount_value": 50,
+      "discount_label": "",
+      "code": "SAVEANNUAL50",
+      "industry": "entertain",
+      "ends_at": "2026-12-31",
+      "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
+      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
+      "source_checked_label": "Runs through end of year (Slickdeals Paramount+ page, Dec 2026)"
     },
     {
       "brand": "Paramount+",
@@ -291,7 +291,7 @@
       "business_state": "",
       "business_zip": "",
       "title": "50% off first year of annual plan (WINTER50)",
-      "description": "Code WINTER50: 50% off first year of an annual plan (Premium $69.99, Essential $44.99). Expires Dec. 31; renews at regular price.",
+      "description": "Code WINTER50: 50% off first year, same $69.99 Premium / $44.99 Essential pricing. Expires Dec. 31.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 50,
@@ -301,47 +301,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
-    },
-    {
-      "brand": "Paramount+",
-      "brand_domain": "paramountplus.com",
-      "business_street": "",
-      "business_city": "",
-      "business_state": "",
-      "business_zip": "",
-      "title": "50% off a year of Paramount+ (UEFA50)",
-      "description": "Code UEFA50: 50% off a year of Paramount+. Expires Dec. 31.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 50,
-      "discount_label": "",
-      "code": "UEFA50",
-      "industry": "entertain",
-      "ends_at": "2026-12-31",
-      "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
-      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31"
-    },
-    {
-      "brand": "Paramount+",
-      "brand_domain": "paramountplus.com",
-      "business_street": "",
-      "business_city": "",
-      "business_state": "",
-      "business_zip": "",
-      "title": "50% off two months of Premium (SHO2MO)",
-      "description": "Code SHO2MO: 50% off two months of Premium, through Dec. 29.",
-      "availability": "Online",
-      "discount_type": "percent",
-      "discount_value": 50,
-      "discount_label": "",
-      "code": "SHO2MO",
-      "industry": "entertain",
-      "ends_at": "2026-12-29",
-      "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
-      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 29"
+      "source_checked_label": "Expires Dec. 31 (Slickdeals Paramount+ page, Dec 2026)"
     },
     {
       "brand": "Pura",
@@ -350,8 +310,8 @@
       "business_city": "",
       "business_state": "",
       "business_zip": "",
-      "title": "20% off Pura Home Plus diffuser (SD20)",
-      "description": "Code SD20: 20% off the Pura Home Plus smart diffuser only; valid through Dec. 31, 2026.",
+      "title": "20% off Pura Home Plus smart diffuser (SD20)",
+      "description": "Code SD20: 20% off the Home Plus diffuser only (retails $79.99), valid through Dec. 31, 2026.",
       "availability": "Online",
       "discount_type": "percent",
       "discount_value": 20,
@@ -361,7 +321,7 @@
       "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/pura-coupon-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry: through Dec. 31, 2026"
+      "source_checked_label": "Valid through Dec. 31, 2026"
     },
     {
       "brand": "Visible",
@@ -371,17 +331,17 @@
       "business_state": "",
       "business_zip": "",
       "title": "$6 off monthly bill (HOLIDAYHACK)",
-      "description": "Code HOLIDAYHACK: $6 off monthly Visible bill. Page states through Dec. 31 in one place and Jan. 1 in another; end date left blank. One promo code per account.",
+      "description": "Code HOLIDAYHACK: $6 off monthly Visible bill. One promo code per account. Source states through Dec. 31 (elsewhere on page Jan. 1); earliest date used.",
       "availability": "Online",
       "discount_type": "amount",
       "discount_value": 6,
       "discount_label": "",
       "code": "HOLIDAYHACK",
       "industry": "telecom",
-      "ends_at": "",
+      "ends_at": "2026-12-31",
       "source_url": "https://daily.slickdeals.net/stores/visible-promo-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
-      "source_checked_label": "Running expiry stated on page (Dec. 31 / Jan. 1)"
+      "source_checked_label": "Through Dec. 31 (Slickdeals Visible page, Dec 2026)"
     },
     {
       "brand": "Visible",
@@ -390,98 +350,114 @@
       "business_city": "",
       "business_state": "",
       "business_zip": "",
-      "title": "2 months free 5G Home Internet with router purchase",
-      "description": "Existing Visible mobile members get two months of 5G Home Internet free when buying the $100 Wi-Fi router; then $30/month. Select areas.",
+      "title": "2 free months of 5G Home Internet with router purchase",
+      "description": "Existing Visible mobile members get two months of 5G Home Internet free when buying the Wi-Fi router for $100; then $30/month. Select areas.",
       "availability": "Online",
       "discount_type": "text",
       "discount_value": "",
-      "discount_label": "2 months free 5G Home Internet with router",
+      "discount_label": "2 months free 5G Home Internet with $100 router",
       "code": "",
       "industry": "telecom",
       "ends_at": "",
       "source_url": "https://daily.slickdeals.net/stores/visible-promo-codes/",
       "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
       "source_checked_label": "Verified active as of December 23, 2026"
+    },
+    {
+      "brand": "Barceló",
+      "brand_domain": "barcelo.com",
+      "business_street": "",
+      "business_city": "",
+      "business_state": "",
+      "business_zip": "",
+      "title": "Extra 10% off hotel bookings (A25US10)",
+      "description": "Code A25US10: an extra 10% off hotel bookings, through Dec. 31.",
+      "availability": "Online",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "discount_label": "",
+      "code": "A25US10",
+      "industry": "hotel",
+      "ends_at": "2026-12-31",
+      "source_url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
+      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
+      "source_checked_label": "Through Dec. 31 (Slickdeals Barceló page, Dec 2026)"
+    },
+    {
+      "brand": "Barceló",
+      "brand_domain": "barcelo.com",
+      "business_street": "",
+      "business_city": "",
+      "business_state": "",
+      "business_zip": "",
+      "title": "10% off city hotel reservations (URB10)",
+      "description": "Code URB10: 10% off city hotel reservations, through Dec. 31.",
+      "availability": "Online",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "discount_label": "",
+      "code": "URB10",
+      "industry": "hotel",
+      "ends_at": "2026-12-31",
+      "source_url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
+      "no_detail_link_reason": "Slickdeals has no per-deal URL; deal is listed on the brand store page.",
+      "source_checked_label": "Through Dec. 31 (Slickdeals Barceló page, Dec 2026)"
     }
   ],
   "skipped": [
     {
       "brand": "Chewy",
-      "title": "WELCOME / APP / other codes",
+      "title": "WELCOME / APP / MORE4LESS / DRYCAT / RX20 / LUNA10 / DEAL10",
       "url": "https://daily.slickdeals.net/stores/chewy-promo-code/",
-      "reason": "No expiry or verified date on page"
+      "reason": "No expiry or verified date; 3-per-brand cap"
     },
     {
       "brand": "Avis",
-      "title": "Other AWD codes, Pay Now, text signup",
+      "title": "K348200, A359807, Pay Now, text signup",
       "url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
-      "reason": "No expiry/verified date; 3-per-brand cap"
+      "reason": "3-per-brand cap / no dated expiry"
+    },
+    {
+      "brand": "AirDoctor",
+      "title": "HUSTLE 40% off",
+      "url": "https://daily.slickdeals.net/stores/airdoctor-discount-code/",
+      "reason": "Mentioned only in editor's take, no expiry or verified date"
     },
     {
       "brand": "Priceline",
       "title": "Disney resort hotels up to 20%",
       "url": "https://daily.slickdeals.net/stores/priceline-promo-code/",
-      "reason": "Ended Dec. 24, 2026"
-    },
-    {
-      "brand": "Priceline",
-      "title": "Rental car deals (EC Rent a Car, York, Easirent, Avis/Budget)",
-      "url": "https://daily.slickdeals.net/stores/priceline-promo-code/",
-      "reason": "Third-party brands, US eligibility/no code unclear or cap"
+      "reason": "Ended Dec 24, before crawl date"
     },
     {
       "brand": "Cabela's",
-      "title": "All offers",
+      "title": "Free express shipping / boat-buyer VIP card",
       "url": "https://daily.slickdeals.net/stores/cabela-s-promo-code/",
-      "reason": "No running expiry/verified date for a usable deal (VIP card is conditional on boat purchase; email code undated)"
-    },
-    {
-      "brand": "Paramount+",
-      "title": "SAVEANNUAL50, other codes",
-      "url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
-      "reason": "No expiry or 3-per-brand cap"
-    },
-    {
-      "brand": "Dyson",
-      "title": "Deals page, owner rewards",
-      "url": "https://daily.slickdeals.net/stores/dyson-promo-codes/",
-      "reason": "No date; prices not verified"
-    },
-    {
-      "brand": "Lenovo",
-      "title": "ACCSAVINGS, OUTLET15, NEWSMBOFFER, EXTRAFIVE",
-      "url": "https://daily.slickdeals.net/stores/lenovo-promo-codes/",
-      "reason": "No expiry/verified date"
-    },
-    {
-      "brand": "LegalZoom",
-      "title": "LAW001010, LZ10, Perk15SP5",
-      "url": "https://daily.slickdeals.net/stores/legalzoom-promo-code/",
-      "reason": "No expiry/verified date"
-    },
-    {
-      "brand": "Pura",
-      "title": "PURA30, PURA25OFF, PURA15",
-      "url": "https://daily.slickdeals.net/stores/pura-coupon-codes/",
-      "reason": "No expiry/verified date"
-    },
-    {
-      "brand": "Visible",
-      "title": "APPLEWATCH, others",
-      "url": "https://daily.slickdeals.net/stores/visible-promo-codes/",
-      "reason": "No expiry/verified date; 3-per-brand cap"
-    },
-    {
-      "brand": "Barcelo",
-      "title": "store page",
-      "url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
-      "reason": "Not fetched (page budget; prioritized mapped brands)"
+      "reason": "No verified date; VIP card requires boat/ATV purchase, no clear industry fit"
     },
     {
       "brand": "Bahia Principe",
-      "title": "store page",
+      "title": "Early booking sale",
       "url": "https://daily.slickdeals.net/stores/bahia-principe-coupons/",
-      "reason": "Not fetched (page budget)"
+      "reason": "No expiry/verified date shown for sale or codes; fetched but no kept row"
+    },
+    {
+      "brand": "Paramount+",
+      "title": "UEFA50, SAVEANNUAL30, LG2024 etc.",
+      "url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
+      "reason": "3-per-brand cap / lower priority"
+    },
+    {
+      "brand": "Barceló",
+      "title": "Other promo codes (APLAYACAR10, BARCELOES10, etc.)",
+      "url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
+      "reason": "3-per-brand cap"
+    },
+    {
+      "brand": "Lenovo",
+      "title": "OUTLET15, ACCSAVINGS, NEWSMBOFFER, EXTRAFIVE",
+      "url": "https://daily.slickdeals.net/stores/lenovo-promo-codes/",
+      "reason": "No expiry or verified date"
     }
   ]
 }

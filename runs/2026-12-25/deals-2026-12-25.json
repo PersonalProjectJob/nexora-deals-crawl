@@ -1,12 +1,53 @@
 [
   {
     "business": {
+      "name": "Ulta Beauty",
+      "city": "Bolingbrook",
+      "state": "IL",
+      "zip": "60440"
+    },
+    "title": "Save 20% on Fragrances",
+    "description": "Online offer. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-27",
+    "source_url": "https://www.coupons.com/coupon-codes/ulta",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-ultabeauty-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/ulta.com"
+  },
+  {
+    "business": {
+      "name": "Sephora",
+      "city": "San Francisco",
+      "state": "CA"
+    },
+    "title": "Free Same-Day Delivery for Beauty Insider Members",
+    "description": "Free same-day delivery on orders for Beauty Insider members. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "Free same-day delivery",
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-04",
+    "source_url": "https://www.coupons.com/coupon-codes/sephora",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-sephora-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/sephora.com"
+  },
+  {
+    "business": {
       "name": "Chewy",
-      "city": "Plantation",
+      "city": "Dania Beach",
       "state": "FL"
     },
-    "title": "Enjoy 30% Off Your First Rx Order with This Chewy Discount Code",
-    "description": "Save 30% on your first Rx order, with a maximum discount of $30. Apply the promo code during checkout to receive the savings. Limit one promotion code per household. This offer is not valid on the listed excluded medications, veterinary diets, Sentinel products, or certain other specified products. While supplies last. Get code on source page.",
+    "title": "30% Off Your First Rx Order",
+    "description": "Max discount $30; limit one promo code per household; excludes listed medications, vet diets, Sentinel products. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 30,
@@ -15,108 +56,108 @@
     "source_url": "https://www.coupons.com/coupon-codes/chewy",
     "source_name": "Coupons.com",
     "external_id": "couponscom-chewy-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
+    "fetched_at": "2026-12-25T15:48:32Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
       "name": "Chewy",
-      "city": "Plantation",
+      "city": "Dania Beach",
       "state": "FL"
     },
-    "title": "New Customers Get $25 eGift Card When You Spend $49+ with This Chewy Promo Code",
-    "description": "Offer valid for new Chewy customers only. Must add $49.00 worth of eligible items to the cart and enter the promo code for the discount at checkout. Limit 1 use per order, limit 1 order per customer. Discount applied at checkout with qualifying purchase. Customers must have an account and be logged in to redeem and view all applicable promotions. Brand exclusions apply. This is an ongoing promo code; we expect it to be usable for the foreseeable future. Get code on source page.",
+    "title": "New Customers: $25 eGift Card with $49+ Order",
+    "description": "New Chewy customers only; add $49+ eligible items; limit 1 order per customer; brand exclusions apply. Get code on source page.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "$25 eGift card with $49+ first order",
+    "discount_label": "$25 eGift card with $49+",
     "industry": "pet",
     "starts_at": "2026-12-25",
     "ends_at": "2027-01-14",
     "source_url": "https://www.coupons.com/coupon-codes/chewy",
     "source_name": "Coupons.com",
     "external_id": "couponscom-chewy-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
+    "fetched_at": "2026-12-25T15:48:32Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
-      "name": "Chewy",
-      "city": "Plantation",
-      "state": "FL"
+      "name": "PetSmart",
+      "city": "Phoenix",
+      "state": "AZ"
     },
-    "title": "Take 40% Off Healthfuls Dog Treats",
-    "description": "Choose from more than 15 choices from Healthfuls, including sweet, savory, and gluten-free treats. Get code on source page.",
+    "title": "$15 Off Dog Food",
+    "description": "Valid on dog food; some exclusions; can be redeemed multiple times on separate orders. Get code on source page.",
     "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 40,
+    "discount_type": "amount",
+    "discount_value": 15,
     "industry": "pet",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-04",
-    "source_url": "https://www.coupons.com/coupon-codes/chewy",
+    "ends_at": "2027-01-12",
+    "source_url": "https://www.coupons.com/coupon-codes/petsmart",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-chewy-03",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/chewy.com"
+    "external_id": "couponscom-petsmart-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/petsmart.com"
   },
   {
     "business": {
-      "name": "Petco",
-      "city": "San Diego",
-      "state": "CA"
+      "name": "PetSmart",
+      "city": "Phoenix",
+      "state": "AZ"
     },
-    "title": "25% Off Wuffes Supplements",
-    "description": "Our link will lead you to applicable products from this brand that will qualify for this discount. Add items to your cart and apply this code at checkout to get 25% off with no minimum spend necessary. Get code on source page.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 25,
-    "industry": "pet",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://www.coupons.com/coupon-codes/petco",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-petco-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/petco.com"
-  },
-  {
-    "business": {
-      "name": "Petco",
-      "city": "San Diego",
-      "state": "CA"
-    },
-    "title": "20% Off Group Classes & Packages",
-    "description": "Use this code to get 20% off Group Classes & Packages for dogs only, for a maximum discount of $30. Get code on source page.",
+    "title": "20% Off Fussie Cat Food",
+    "description": "Applies only to Fussie Cat food; at least one item from the brand in cart; cannot be combined. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
     "industry": "pet",
     "starts_at": "2026-12-25",
-    "ends_at": "2026-12-25",
-    "source_url": "https://www.coupons.com/coupon-codes/petco",
+    "ends_at": "2027-01-05",
+    "source_url": "https://www.coupons.com/coupon-codes/petsmart",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-petco-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/petco.com"
+    "external_id": "couponscom-petsmart-02",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/petsmart.com"
   },
   {
     "business": {
-      "name": "Petco",
-      "city": "San Diego",
-      "state": "CA"
+      "name": "Walgreens",
+      "city": "Deerfield",
+      "state": "IL"
     },
-    "title": "Buy 1, Get 1 Free All Holiday Items",
-    "description": "Buy 1, Get 1 Free All Holiday Items",
+    "title": "30% Off Contact Lenses",
+    "description": "Valid prescription required; excludes lens solutions, accessories and taxes. Get code on source page.",
     "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Buy 1, Get 1 free on all holiday items",
-    "industry": "pet",
+    "discount_type": "percent",
+    "discount_value": 30,
+    "industry": "eye",
     "starts_at": "2026-12-25",
-    "ends_at": "2026-12-28",
-    "source_url": "https://www.coupons.com/coupon-codes/petco",
+    "ends_at": "2027-01-04",
+    "source_url": "https://www.coupons.com/coupon-codes/walgreens",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-petco-03",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/petco.com"
+    "external_id": "couponscom-walgreens-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/walgreens.com"
+  },
+  {
+    "business": {
+      "name": "Walgreens",
+      "city": "Deerfield",
+      "state": "IL"
+    },
+    "title": "25% Off FSA Full-Price Items",
+    "description": "Valid for all customers on qualifying full-priced FSA items. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 25,
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-11",
+    "source_url": "https://www.coupons.com/coupon-codes/walgreens",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-walgreens-02",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
@@ -124,9 +165,9 @@
       "city": "Houston",
       "state": "TX"
     },
-    "title": "Take $10 Off Signature Service Oil Change",
-    "description": "This offer is only valid at select locations. Get code on source page.",
-    "availability": "In-store (participating locations)",
+    "title": "$10 Off Signature Service Oil Change",
+    "description": "Only valid at select locations; taxes and supply fees extra; not valid with other offers for the same service. Get code on source page.",
+    "availability": "In-store",
     "discount_type": "amount",
     "discount_value": 10,
     "industry": "mechanic",
@@ -135,114 +176,50 @@
     "source_url": "https://www.coupons.com/coupon-codes/jiffy-lube",
     "source_name": "Coupons.com",
     "external_id": "couponscom-jiffylube-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
+    "fetched_at": "2026-12-25T15:48:32Z",
     "logo_url": "https://logo.clearbit.com/jiffylube.com"
   },
   {
     "business": {
-      "name": "Jiffy Lube",
-      "city": "Houston",
-      "state": "TX"
+      "name": "Advance Auto Parts",
+      "city": "Raleigh",
+      "state": "NC"
     },
-    "title": "Use This Jiffy Lube Coupon to Save $20 on Your Next Oil Change",
-    "description": "Find a participating location on the linked page to schedule your Jiffy Lube Signature Service Oil Change, and use the coupon to save $20. Get code on source page.",
-    "availability": "In-store (participating locations)",
-    "discount_type": "amount",
-    "discount_value": 20,
-    "industry": "mechanic",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-05",
-    "source_url": "https://www.coupons.com/coupon-codes/jiffy-lube",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-jiffylube-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/jiffylube.com"
-  },
-  {
-    "business": {
-      "name": "Jiffy Lube",
-      "city": "Houston",
-      "state": "TX"
-    },
-    "title": "Save $10 on Your Next Transmission Service",
-    "description": "Find your local participating Jiffy Lube location on the linked landing page to schedule your transmission service. Use this code to receive the $10 discount on your service. Get code on source page.",
-    "availability": "In-store (participating locations)",
-    "discount_type": "amount",
-    "discount_value": 10,
-    "industry": "mechanic",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-05",
-    "source_url": "https://www.coupons.com/coupon-codes/jiffy-lube",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-jiffylube-03",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/jiffylube.com"
-  },
-  {
-    "business": {
-      "name": "Goodyear Auto Service",
-      "street": "200 Innovation Way",
-      "city": "Akron",
-      "state": "OH",
-      "zip": "44316"
-    },
-    "title": "Up to $100 Off Your Tires with This Goodyear Auto Service Coupon",
-    "description": "Up to amount per source title. Get code on source page.",
-    "availability": "Online / In-store",
-    "discount_type": "amount",
-    "discount_value": 100,
-    "industry": "tire",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-01",
-    "source_url": "https://www.coupons.com/coupon-codes/goodyear-auto-service",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-goodyearautoservice-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/goodyearautoservice.com"
-  },
-  {
-    "business": {
-      "name": "Goodyear Auto Service",
-      "street": "200 Innovation Way",
-      "city": "Akron",
-      "state": "OH",
-      "zip": "44316"
-    },
-    "title": "20% Off Tires When You Apply This Coupon",
-    "description": "All customers save 20% on next order. Applicable to sitewide orders, including all-season tires. However, not valid with other offers or codes. Get code on source page.",
-    "availability": "Online / In-store",
+    "title": "10% Off Sitewide or 20% Off $100+",
+    "description": "10% off with no minimum; 20% once subtotal reaches $100. Get code on source page.",
+    "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
-    "industry": "tire",
+    "industry": "auto_other",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-15",
-    "source_url": "https://www.coupons.com/coupon-codes/goodyear-auto-service",
+    "ends_at": "2026-12-30",
+    "source_url": "https://www.coupons.com/coupon-codes/advanceautoparts",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-goodyearautoservice-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/goodyearautoservice.com"
+    "external_id": "couponscom-advanceautoparts-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   },
   {
     "business": {
-      "name": "Goodyear Auto Service",
-      "street": "200 Innovation Way",
-      "city": "Akron",
-      "state": "OH",
-      "zip": "44316"
+      "name": "AutoZone",
+      "street": "123 S Front St",
+      "city": "Memphis",
+      "state": "TN",
+      "zip": "38103"
     },
-    "title": "Buy 3 Cooper Tires and Get Another 1 for Free",
-    "description": "Buy 3 tires and get the 4th free when you purchase and install 4 Cooper Endeavor or Endeavor Plus tires. Valid for all customers. The tire set must be for the same vehicle. The lowest or equal value tire will be free.",
-    "availability": "Online / In-store",
-    "discount_type": "text",
-    "discount_label": "Buy 3 Cooper tires, get the 4th free",
-    "industry": "tire",
+    "title": "20% Off Orders Over $100 + Free Next Day Delivery",
+    "description": "Online ship-to-home orders over $100; excludes batteries, oversized items and listed brands; next-day delivery in select markets. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "industry": "auto_other",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-09",
-    "source_url": "https://www.coupons.com/coupon-codes/goodyear-auto-service",
+    "ends_at": "2027-01-02",
+    "source_url": "https://www.coupons.com/coupon-codes/autozone",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-goodyearautoservice-03",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/goodyearautoservice.com"
+    "external_id": "couponscom-autozone-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/autozone.com"
   },
   {
     "business": {
@@ -250,9 +227,9 @@
       "city": "Parsippany",
       "state": "NJ"
     },
-    "title": "Avis Discount Code for Up to 35% Off Base Rates with Pay Now",
-    "description": "Maximum discount of 35% off is possible. Get code on source page.",
-    "availability": "Online / In-store",
+    "title": "Up to 35% Off Base Rates with Pay Now",
+    "description": "Maximum discount of 35% possible. Get code on source page.",
+    "availability": "Online",
     "discount_type": "percent",
     "discount_value": 35,
     "industry": "carrental",
@@ -261,108 +238,68 @@
     "source_url": "https://www.coupons.com/coupon-codes/avis",
     "source_name": "Coupons.com",
     "external_id": "couponscom-avis-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
+    "fetched_at": "2026-12-25T15:48:32Z",
     "logo_url": "https://logo.clearbit.com/avis.com"
   },
   {
     "business": {
-      "name": "Avis",
-      "city": "Parsippany",
-      "state": "NJ"
+      "name": "1-800-Flowers",
+      "city": "Jericho",
+      "state": "NY"
     },
-    "title": "10% Off Local Car Rentals",
-    "description": "Enter your AWD number in the designated field at checkout. Taxes, fees are excluded. Blackout dates and minimum rental requirements may apply. Get code on source page.",
-    "availability": "Online / In-store",
+    "title": "25% Off Items",
+    "description": "No minimum spend; excludes service charges, shipping, taxes; cannot be combined with other offers. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 25,
+    "industry": "flower",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-04",
+    "source_url": "https://www.coupons.com/coupon-codes/1800flowers",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-1800flowers-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/1800flowers.com"
+  },
+  {
+    "business": {
+      "name": "Zenni Optical",
+      "city": "Novato",
+      "state": "CA"
+    },
+    "title": "10% Off Sitewide",
+    "description": "Some exclusions may apply. Get code on source page.",
+    "availability": "Online",
     "discount_type": "percent",
     "discount_value": 10,
-    "industry": "carrental",
+    "industry": "eyewear",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-06",
-    "source_url": "https://www.coupons.com/coupon-codes/avis",
+    "ends_at": "2026-12-28",
+    "source_url": "https://www.coupons.com/coupon-codes/zennioptical",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-avis-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/avis.com"
+    "external_id": "couponscom-zennioptical-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/zennioptical.com"
   },
   {
     "business": {
-      "name": "Belle Tire",
-      "city": "Allen Park",
-      "state": "MI"
+      "name": "Zenni Optical",
+      "city": "Novato",
+      "state": "CA"
     },
-    "title": "Get Up to $160 Off at Year End Sale",
-    "description": "Up to amount per source title. Spend $500 and get $40 off, spend $1000 to get $80 off, spend $1500 to get $120 off, or spend $2000+ to get $160 off. Get code on source page.",
-    "availability": "Online / In-store",
-    "discount_type": "amount",
-    "discount_value": 160,
-    "industry": "tire",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-01",
-    "source_url": "https://www.coupons.com/coupon-codes/belletire",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-belletire-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/belletire.com"
-  },
-  {
-    "business": {
-      "name": "Discount Tire",
-      "city": "Scottsdale",
-      "state": "AZ"
-    },
-    "title": "Free Tire Rotation and Balance with Every Purchase",
-    "description": "Every tire purchase includes free rotations, rebalancing, air checks, flat repairs, and inspections. Visit your local store to schedule an appointment for these complimentary services after buying.",
-    "availability": "In-store",
-    "discount_type": "text",
-    "discount_label": "Free tire rotation and balance with every tire purchase",
-    "industry": "tire",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-05",
-    "source_url": "https://www.coupons.com/coupon-codes/discount-tire",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-discounttire-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/discounttire.com"
-  },
-  {
-    "business": {
-      "name": "Domino's Pizza",
-      "city": "Ann Arbor",
-      "state": "MI"
-    },
-    "title": "35% Off Your Order",
-    "description": "Apply this promo code at checkout to get 35% off all menu items. Get code on source page.",
-    "availability": "Online / In-store",
-    "discount_type": "percent",
-    "discount_value": 35,
-    "industry": "fastfood",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-12",
-    "source_url": "https://www.coupons.com/coupon-codes/dominos",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-dominospizza-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/dominos.com"
-  },
-  {
-    "business": {
-      "name": "Domino's Pizza",
-      "city": "Ann Arbor",
-      "state": "MI"
-    },
-    "title": "20% Off Delivery Orders",
-    "description": "Apply this code at checkout to get 20% off any delivery order. Get code on source page.",
-    "availability": "Online / In-store",
+    "title": "20% Off Your Order",
+    "description": "No minimum spend required. Get code on source page.",
+    "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
-    "industry": "fastfood",
+    "industry": "eyewear",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-13",
-    "source_url": "https://www.coupons.com/coupon-codes/dominos",
+    "ends_at": "2027-01-12",
+    "source_url": "https://www.coupons.com/coupon-codes/zennioptical",
     "source_name": "Coupons.com",
-    "external_id": "couponscom-dominospizza-02",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/dominos.com"
+    "external_id": "couponscom-zennioptical-02",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/zennioptical.com"
   },
   {
     "business": {
@@ -371,79 +308,268 @@
       "state": "PA"
     },
     "title": "Buy 1 Get 1 50% Off GNC Brand Items",
-    "description": "Make sure you have two items in your cart and enjoy their buy 1, get 1 for 50% off when applying the promo code provided during checkout. Not stackable with other active offers. Get code on source page.",
+    "description": "Two items in cart; not stackable with other active offers. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 50,
     "industry": "pharm",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-07",
+    "ends_at": "2027-01-06",
     "source_url": "https://www.coupons.com/coupon-codes/gnc",
     "source_name": "Coupons.com",
     "external_id": "couponscom-gnc-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
+    "fetched_at": "2026-12-25T15:48:32Z",
     "logo_url": "https://logo.clearbit.com/gnc.com"
   },
   {
     "business": {
-      "name": "Dermstore"
+      "name": "iHerb",
+      "city": "Irvine",
+      "state": "CA"
     },
-    "title": "New Customers Get a 15% Discount",
-    "description": "Available to new customers only. The discount is valid on your first order. No minimum spend is required. Get code on source page.",
+    "title": "20% Off Swanson Products",
+    "description": "Applies only to Swanson products. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-08",
+    "source_url": "https://www.coupons.com/coupon-codes/iherb",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-iherb-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/iherb.com"
+  },
+  {
+    "business": {
+      "name": "Domino's",
+      "city": "Ann Arbor",
+      "state": "MI"
+    },
+    "title": "35% Off Your Order",
+    "description": "Applies to all menu items at checkout. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 35,
+    "industry": "fastfood",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-12",
+    "source_url": "https://www.coupons.com/coupon-codes/dominos",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-dominos-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/dominos.com"
+  },
+  {
+    "business": {
+      "name": "Domino's",
+      "city": "Ann Arbor",
+      "state": "MI"
+    },
+    "title": "Large 2-Topping Pizza & 8-Piece Stuffed Cheesy Bread for $16",
+    "description": "Bundle; carry out or delivery. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "Large 2-topping + stuffed cheesy bread $16",
+    "industry": "fastfood",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-08",
+    "source_url": "https://www.coupons.com/coupon-codes/dominos",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-dominos-02",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/dominos.com"
+  },
+  {
+    "business": {
+      "name": "Valvoline",
+      "city": "Lexington",
+      "state": "KY"
+    },
+    "title": "$25 Off Full-Service Synthetic or Synthetic Blend Oil Change",
+    "description": "New customers only; up to 5 quarts oil, filter, lube & maintenance check; excludes battery replacement/state inspection; not valid with other same-service offers. Get code on source page.",
+    "availability": "In-store",
+    "discount_type": "amount",
+    "discount_value": 25,
+    "industry": "mechanic",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-05",
+    "source_url": "https://www.coupons.com/coupon-codes/valvoline",
+    "source_name": "Coupons.com",
+    "external_id": "couponscom-valvoline-01",
+    "fetched_at": "2026-12-25T15:48:32Z",
+    "logo_url": "https://logo.clearbit.com/valvoline.com"
+  },
+  {
+    "business": {
+      "name": "Uber Eats",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94158"
+    },
+    "title": "$10 off first order of $20+ (December 2026 promo code)",
+    "description": "New Uber Eats customers only; some exclusions apply; limited to 9,000 uses. Valid Dec 1-31, 2026.",
+    "availability": "Online / App",
+    "discount_type": "amount",
+    "discount_value": 10,
+    "code": "eats15us1226",
+    "industry": "homefood",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-ubereats-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/ubereats.com"
+  },
+  {
+    "business": {
+      "name": "DoorDash",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94107"
+    },
+    "title": "50% off next three orders of $15+",
+    "description": "$10 max savings per order; other exclusions may apply.",
+    "availability": "Online / App",
+    "discount_type": "percent",
+    "discount_value": 50,
+    "code": "50YUM",
+    "industry": "homefood",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/s61024/Door-Dash/21809551.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-doordash-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/doordash.com"
+  },
+  {
+    "business": {
+      "name": "Delta Air Lines",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30320"
+    },
+    "title": "$100 eCredit after eligible international flight (Cyber Week)",
+    "description": "SkyMiles members must enroll before booking; one credit per member; select international Delta Main routes, fly Jan 15-Mar 31, 2027; award, Comfort and Premium Select fares excluded. Get code not required. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "amount",
+    "discount_value": 100,
+    "industry": "flight",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-03-31",
+    "source_url": "https://www.dealnews.com/Delta-Cyber-Monday-Flight-Deals-for-100-eCredit-w-eligible-flight/22455211.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-deltaairlines-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/delta.com"
+  },
+  {
+    "business": {
+      "name": "Frontier Airlines",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80249"
+    },
+    "title": "2027 GoWild Unlimited Flight Annual Pass $399",
+    "description": "Travel after purchase through Dec 31, 2027; $349 for eligible Discount Den members; 1 cent airfare per eligible segment plus taxes and fees; subject to availability, additional charges on peak dates.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "GoWild annual pass $399",
+    "industry": "flight",
+    "starts_at": "2026-12-25",
+    "source_url": "https://www.dealnews.com/Frontier-Airlines-2027-Go-Wild-Unlimited-Flight-Annual-Pass-for-399/22472703.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-frontierairlines-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/flyfrontier.com"
+  },
+  {
+    "business": {
+      "name": "Booking.com"
+    },
+    "title": "Late Escape end-of-year hotel deals: 15% off or more",
+    "description": "Participating properties; stays Oct 1, 2026-Jan 7, 2027; book by Jan 7, 2027; discount applied before taxes and fees. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 15,
-    "industry": "cosmetic",
+    "industry": "hotel",
     "starts_at": "2026-12-25",
     "ends_at": "2027-01-07",
-    "source_url": "https://www.coupons.com/coupon-codes/dermstore",
-    "source_name": "Coupons.com",
-    "external_id": "couponscom-dermstore-01",
-    "fetched_at": "2026-12-25T10:48:36Z",
-    "logo_url": "https://logo.clearbit.com/dermstore.com"
-  },
-  {
-    "business": {
-      "name": "Cruise America"
-    },
-    "title": "RV rental: buy 4 nights, get 1 free",
-    "description": "Promo code FRD41 gives 1 free night on any motorhome rental of 5 nights or longer, any size, at North American rental centers, departure by Oct 31, 2027. 1 free night per rental; can't be combined with other promotions.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Buy 4 nights, get 1 free",
-    "code": "FRD41",
-    "industry": "carrental",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Cruise-America-RV-Rental-Deal-Buy-4-Nights-Get-1-Free/22465169.html",
+    "source_url": "https://www.dealnews.com/Booking-com-Late-Escape-End-of-Year-Hotel-Deals-15-off-or-more/22402852.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-cruiseamerica-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
+    "external_id": "dealnews-bookingcom-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/booking.com"
   },
   {
     "business": {
-      "name": "Cruise America"
+      "name": "Expedia",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98119"
     },
-    "title": "RV rentals 25% off time and mileage",
-    "description": "Promo code BF26 takes 25% off time and mileage on RV rentals for departures from any Cruise America Rental Center in North America through Dec 31, 2027. Can't be combined with other promotions.",
+    "title": "Member deal: extra 10% off select hotel stays",
+    "description": "Expedia members only; select hotels. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 25,
-    "code": "BF26",
+    "discount_value": 10,
+    "industry": "hotel",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/s613/Expedia/21810886.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-expedia-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/expedia.com"
+  },
+  {
+    "business": {
+      "name": "Expedia",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98119"
+    },
+    "title": "Cheap flights to Los Angeles from $55",
+    "description": "Prices vary by dates and airline.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "Flights to Los Angeles from $55",
+    "industry": "flight",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/s613/Expedia/21811089.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-expedia-02",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/expedia.com"
+  },
+  {
+    "business": {
+      "name": "KAYAK"
+    },
+    "title": "Seattle car rentals from $20/day",
+    "description": "Prices vary by dates and provider.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "Car rentals from $20/day",
     "industry": "carrental",
     "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Cruise-America-RV-Rentals-Black-Friday-Deals-25-off/22465156.html",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/s60556/KAYAK/21812568.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-cruiseamerica-02",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
+    "external_id": "dealnews-kayak-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/kayak.com"
   },
   {
     "business": {
       "name": "RVshare"
     },
     "title": "$100 off RV rentals of $600+",
-    "description": "Save $100 on RV bookings of $600 or more with code NEWYEAR100.",
+    "description": "Code NEWYEAR100; applies to rental price only (not taxes, fees, upgrades, delivery, insurance); one code per user.",
     "availability": "Online",
     "discount_type": "amount",
     "discount_value": 100,
@@ -454,7 +580,7 @@
     "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html",
     "source_name": "DealNews",
     "external_id": "dealnews-rvshare-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
+    "fetched_at": "2026-12-25T15:48:27Z",
     "logo_url": "https://logo.clearbit.com/rvshare.com"
   },
   {
@@ -462,7 +588,7 @@
       "name": "RVshare"
     },
     "title": "$100 off RV rentals of $650+",
-    "description": "Save $100 on RV bookings of $650 or more with code DNDEC100.",
+    "description": "Code DNDEC100; applies to rental price only (not taxes, fees, upgrades, delivery, insurance); one code per user.",
     "availability": "Online",
     "discount_type": "amount",
     "discount_value": 100,
@@ -473,47 +599,108 @@
     "source_url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html",
     "source_name": "DealNews",
     "external_id": "dealnews-rvshare-02",
-    "fetched_at": "2026-12-25T10:48:37Z",
+    "fetched_at": "2026-12-25T15:48:27Z",
     "logo_url": "https://logo.clearbit.com/rvshare.com"
   },
   {
     "business": {
-      "name": "Uber Eats",
-      "city": "San Francisco",
-      "state": "CA"
+      "name": "Cruise America"
     },
-    "title": "$10 off first order of $20+",
-    "description": "New Uber Eats customers: promo code eats15us1226 saves $10 on a first order of $20 or more. Limited to 9,000 uses; some exclusions apply.",
-    "availability": "Online",
-    "discount_type": "amount",
-    "discount_value": 10,
-    "code": "eats15us1226",
-    "industry": "food_other",
+    "title": "RV rentals: 25% off time and mileage (code BF26)",
+    "description": "Departures from any Cruise America rental center in North America through Dec 31, 2027; cannot be combined with other promotions.",
+    "availability": "Online / Phone",
+    "discount_type": "percent",
+    "discount_value": 25,
+    "code": "BF26",
+    "industry": "carrental",
     "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/Uber-Eats-December-2026-Promo-Code-for-10-off-20-first-order/22465022.html",
+    "ends_at": "2027-12-31",
+    "source_url": "https://www.dealnews.com/Cruise-America-RV-Rentals-Black-Friday-Deals-25-off/22465156.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-ubereats-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/ubereats.com"
+    "external_id": "dealnews-cruiseamerica-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
   },
   {
     "business": {
-      "name": "Booking.com"
+      "name": "Cruise America"
     },
-    "title": "Late Escape hotel deals: 15% off or more",
-    "description": "15% or more off hotel and rental stays through Jan 7, 2027; discount applied before taxes and charges. Get code on source page.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 15,
-    "industry": "hotel",
+    "title": "Buy 4 nights, get 1 free on RV rental",
+    "description": "Motorhome rentals of 5+ nights; max 1 free night per rental; departure by Oct 31, 2027; cannot be combined with other promotions.",
+    "availability": "Online / Phone",
+    "discount_type": "text",
+    "discount_label": "Buy 4 nights, get 1 free",
+    "code": "FRD41",
+    "industry": "carrental",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-07",
-    "source_url": "https://www.dealnews.com/Booking-com-Late-Escape-End-of-Year-Hotel-Deals-15-off-or-more/22402852.html",
+    "source_url": "https://www.dealnews.com/Cruise-America-RV-Rental-Deal-Buy-4-Nights-Get-1-Free/22465169.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-bookingcom-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/booking.com"
+    "external_id": "dealnews-cruiseamerica-02",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/cruiseamerica.com"
+  },
+  {
+    "business": {
+      "name": "Lowe's",
+      "city": "Mooresville",
+      "state": "NC",
+      "zip": "28117"
+    },
+    "title": "Outdoor December Deal Drops: up to 66% off",
+    "description": "Outdoor living deals, new deals added weekly; free shipping with $25+ for MyLowe's Rewards members; pickup may be available.",
+    "availability": "Online / In-store",
+    "discount_type": "text",
+    "discount_label": "Up to 66% off outdoor deals",
+    "industry": "shop_other",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://www.dealnews.com/Lowes-Outdoor-December-Deal-Drops-Up-to-66-off-free-shipping-w-25/22467209.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-lowes-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/lowes.com"
+  },
+  {
+    "business": {
+      "name": "Lowe's",
+      "city": "Mooresville",
+      "state": "NC",
+      "zip": "28117"
+    },
+    "title": "Craftsman Versastack 20-piece mechanics tool set $20 (was $37)",
+    "description": "Free shipping with $25+ for MyLowe's Rewards members; pickup may be available.",
+    "availability": "Online / In-store",
+    "discount_type": "text",
+    "discount_label": "$20, was $37",
+    "industry": "shop_other",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-30",
+    "source_url": "https://www.dealnews.com/Craftsman-Versastack-1-4-Drive-20-Piece-Metric-SAE-Mechanics-Tool-Set-w-Hard-Case-for-20-free-shipping-w-25/22535839.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-lowes-02",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/lowes.com"
+  },
+  {
+    "business": {
+      "name": "Lowe's",
+      "city": "Mooresville",
+      "state": "NC",
+      "zip": "28117"
+    },
+    "title": "Kreg Rebel Pocket-Hole Joiner $149 (was $299)",
+    "description": "$150 off through Dec 25; MyLowe's Rewards members get free shipping; pickup may be available.",
+    "availability": "Online / In-store",
+    "discount_type": "text",
+    "discount_label": "$149, was $299",
+    "industry": "shop_other",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-25",
+    "source_url": "https://www.dealnews.com/Kreg-Rebel-Pocket-Hole-Joiner-for-149-free-shipping/22537690.html",
+    "source_name": "DealNews",
+    "external_id": "dealnews-lowes-03",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/lowes.com"
   },
   {
     "business": {
@@ -522,11 +709,11 @@
       "state": "CT",
       "zip": "06461"
     },
-    "title": "Footlong, chips or cookie and drink for $9.99",
-    "description": "Use promo code MEAL999. Offer ends Dec 31, 2026.",
-    "availability": "Online",
+    "title": "Footlong, chips or cookie, and drink for $9.99",
+    "description": "Promo code MEAL999.",
+    "availability": "Online / App",
     "discount_type": "text",
-    "discount_label": "Footlong + chips/cookie + drink $9.99",
+    "discount_label": "Footlong meal $9.99",
     "code": "MEAL999",
     "industry": "fastfood",
     "starts_at": "2026-12-25",
@@ -534,7 +721,7 @@
     "source_url": "https://www.dealnews.com/s1881/Subway/21805841.html",
     "source_name": "DealNews",
     "external_id": "dealnews-subway-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
+    "fetched_at": "2026-12-25T15:48:27Z",
     "logo_url": "https://logo.clearbit.com/subway.com"
   },
   {
@@ -544,19 +731,19 @@
       "state": "CT",
       "zip": "06461"
     },
-    "title": "Two footlongs for $12.99",
-    "description": "Use promo code FTL1299. Offer ends Dec 31, 2026.",
-    "availability": "Online",
+    "title": "Buy 1 footlong, get 2nd for $1",
+    "description": "Promo code BOGO1.",
+    "availability": "Online / App",
     "discount_type": "text",
-    "discount_label": "2 footlongs for $12.99",
-    "code": "FTL1299",
+    "discount_label": "BOGO footlong, 2nd for $1",
+    "code": "BOGO1",
     "industry": "fastfood",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s1881/Subway/21805827.html",
+    "source_url": "https://www.dealnews.com/s1881/Subway/21805833.html",
     "source_name": "DealNews",
     "external_id": "dealnews-subway-02",
-    "fetched_at": "2026-12-25T10:48:37Z",
+    "fetched_at": "2026-12-25T15:48:27Z",
     "logo_url": "https://logo.clearbit.com/subway.com"
   },
   {
@@ -566,234 +753,64 @@
       "state": "CT",
       "zip": "06461"
     },
-    "title": "Buy one footlong, get one free",
-    "description": "Promo code BOGOFL: buy one footlong, get one free. Valid through Dec 31, 2026.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "BOGO footlong",
-    "code": "BOGOFL",
+    "title": "20% off",
+    "description": "Promo code FL699.",
+    "availability": "Online / App",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "code": "FL699",
     "industry": "fastfood",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s1881/Subway/21827077.html",
+    "source_url": "https://www.dealnews.com/s1881/Subway/21805829.html",
     "source_name": "DealNews",
     "external_id": "dealnews-subway-03",
-    "fetched_at": "2026-12-25T10:48:37Z",
+    "fetched_at": "2026-12-25T15:48:27Z",
     "logo_url": "https://logo.clearbit.com/subway.com"
   },
   {
     "business": {
-      "name": "DoorDash",
-      "city": "San Francisco",
-      "state": "CA"
+      "name": "Walgreens",
+      "city": "Deerfield",
+      "state": "IL",
+      "zip": "60015"
     },
-    "title": "$10 off your next order",
-    "description": "Promo code GETHALF takes $10 off your next DoorDash purchase. Expires Dec 31, 2026.",
-    "availability": "Online",
-    "discount_type": "amount",
-    "discount_value": 10,
-    "code": "GETHALF",
-    "industry": "food_other",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s61024/Door-Dash/21809545.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-doordash-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/doordash.com"
-  },
-  {
-    "business": {
-      "name": "DoorDash",
-      "city": "San Francisco",
-      "state": "CA"
-    },
-    "title": "50% off next three orders of $15+",
-    "description": "Promo code 50YUM: 50% off your next three orders of $15 or more, $10 max savings per order, other exclusions may apply. Valid through Dec 31, 2026.",
+    "title": "Extra 25% off sitewide orders of $25+ (new customers)",
+    "description": "New customers only; shipping $5.99, free on $35+; pickup may be available.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 50,
-    "code": "50YUM",
-    "industry": "food_other",
+    "discount_value": 25,
+    "code": "WELCOME25",
+    "industry": "pharm",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s61024/Door-Dash/21809551.html",
+    "source_url": "https://www.dealnews.com/s289/Walgreens/21823877.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-doordash-02",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/doordash.com"
+    "external_id": "dealnews-walgreens-01",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
-      "name": "DoorDash",
-      "city": "San Francisco",
-      "state": "CA"
+      "name": "Walgreens",
+      "city": "Deerfield",
+      "state": "IL",
+      "zip": "60015"
     },
-    "title": "20% off orders of $25+",
-    "description": "Promo code GAMEDAY: 20% off orders of $25 or more. Offer ends Dec 31, 2026.",
+    "title": "Extra 20% off orders of $60+",
+    "description": "Shipping $5.99, free on $35+; pickup may be available.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
-    "code": "GAMEDAY",
-    "industry": "food_other",
+    "code": "SAVE20",
+    "industry": "pharm",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s61024/Door-Dash/21809547.html",
+    "source_url": "https://www.dealnews.com/s289/Walgreens/21823845.html",
     "source_name": "DealNews",
-    "external_id": "dealnews-doordash-03",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/doordash.com"
-  },
-  {
-    "business": {
-      "name": "Instacart",
-      "city": "San Francisco",
-      "state": "CA"
-    },
-    "title": "$15 off with promo code",
-    "description": "Promo code WELCOME15 gets $15 off at Instacart. Offer expires Dec 31, 2026.",
-    "availability": "Online",
-    "discount_type": "amount",
-    "discount_value": 15,
-    "code": "WELCOME15",
-    "industry": "market",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/s57521/Instacart-Inc/21804801.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-instacart-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/instacart.com"
-  },
-  {
-    "business": {
-      "name": "Best Buy",
-      "city": "Richfield",
-      "state": "MN",
-      "zip": "55423"
-    },
-    "title": "Viper 2-way remote start with Geek Squad installation $330",
-    "description": "$330, down from $550. Installation covers basic labor only; vehicle-specific parts will likely add $10 to $300 at checkout. Deal ends Dec 25 and can't be combined with other offers.",
-    "availability": "Online / in store install",
-    "discount_type": "text",
-    "discount_label": "$330 (was $550)",
-    "industry": "tint",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Viper-2-Way-Remote-Start-System-w-Geek-Squad-Installation-for-330-free-shipping/22532791.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-bestbuy-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/bestbuy.com"
-  },
-  {
-    "business": {
-      "name": "Walmart",
-      "city": "Bentonville",
-      "state": "AR",
-      "zip": "72716"
-    },
-    "title": "Goodyear UltraGrip Performance+ SUV winter tire 225/60R17 $82.04",
-    "description": "Goodyear UltraGrip Performance+ SUV Winter 225/60R17 103V XL tire for $82.04 (about $69 off). Shipping is free.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "$82.04 (was ~$151)",
-    "industry": "tire",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Goodyear-Ultra-Grip-Performance-SUV-Winter-225-60-R17-103-V-XL-Tire-for-82-free-shipping/22536096.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-walmart-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/walmart.com"
-  },
-  {
-    "business": {
-      "name": "Sephora"
-    },
-    "title": "Holiday gift sets and beauty items $50 or less",
-    "description": "387 gift sets and beauty items at $50 or less, including sets from Yves Saint Laurent, Sol de Janeiro, Rare Beauty and Fenty Beauty. Members get free shipping; pickup may be available.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Gift sets $50 or less",
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Sephora-Holiday-Gift-Sets-for-Under-50-free-shipping/22535721.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-sephora-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/sephora.com"
-  },
-  {
-    "business": {
-      "name": "Lensmart"
-    },
-    "title": "Extra 20% off prescription glasses + BOGO 50% off",
-    "description": "Glasses from $19.95; coupon code DNVIP gives an extra 20% off all orders plus 50% off every second frame. Shipping $5.90, free on orders of $65+.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 20,
-    "code": "DNVIP",
-    "industry": "eyewear",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Lensmart-Affordable-Prescription-Glasses-Holiday-Sale-for-From-20-extra-20-off-BOGO-50-off-free-shipping-w-65/22485418.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-lensmart-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/lensmart.com"
-  },
-  {
-    "business": {
-      "name": "Foot Locker",
-      "city": "New York",
-      "state": "NY"
-    },
-    "title": "Foot Locker Sale up to 71% off",
-    "description": "More than 2,000 sale items across men's, women's and kids' shoes, clothing and accessories, including Nike, Jordan, New Balance, adidas and On. Free shipping for members.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Up to 71% off",
-    "industry": "shoes",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/Foot-Locker-Sale-Up-to-71-off-free-shipping/22536120.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-footlocker-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/footlocker.com"
-  },
-  {
-    "business": {
-      "name": "lululemon"
-    },
-    "title": "Winter Sale 2026 up to 70% off",
-    "description": "Winter Sale with hundreds of items up to 70% off, discontinued shoe line up to 50% off. All orders get free shipping.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Up to 70% off",
-    "industry": "fashion",
-    "starts_at": "2026-12-25",
-    "source_url": "https://www.dealnews.com/lululemon-Winter-Sale-2026-Up-to-70-off-free-shipping/22536115.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-lululemon-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/lululemon.com"
-  },
-  {
-    "business": {
-      "name": "Woot"
-    },
-    "title": "Beautification Station Sale deals from $1.99",
-    "description": "Beauty and personal care markdowns (skincare, makeup, hair tools, razors, nail care) from brands like Olay, Burt's Bees and CHI; Prime members get free shipping. Deal ends Dec 31.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Deals from $1.99",
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://www.dealnews.com/Woot-Beautification-Station-Sale-for-Deals-from-1-99-free-shipping-w-Prime/22535240.html",
-    "source_name": "DealNews",
-    "external_id": "dealnews-woot-01",
-    "fetched_at": "2026-12-25T10:48:37Z",
-    "logo_url": "https://logo.clearbit.com/woot.com"
+    "external_id": "dealnews-walgreens-02",
+    "fetched_at": "2026-12-25T15:48:27Z",
+    "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
@@ -814,7 +831,7 @@
     "source_url": "https://daily.slickdeals.net/stores/chewy-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-chewy-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
@@ -826,7 +843,7 @@
       "zip": "33322"
     },
     "title": "20% off select pet items for members (BDAY20)",
-    "description": "Code BDAY20: 20% off select pet items for members, through Dec. 31.",
+    "description": "Code BDAY20: 20% off select pet items for members.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -837,7 +854,7 @@
     "source_url": "https://daily.slickdeals.net/stores/chewy-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-chewy-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
@@ -849,10 +866,10 @@
       "zip": "07054"
     },
     "title": "Free one-class car upgrade (UUWA036)",
-    "description": "Coupon UUWA036: one-time, one-class upgrade. Book at least 24 hours ahead for a rental starting on or before Dec. 31, 2026; applied at pickup, subject to availability. One coupon code plus one AWD number per booking.",
+    "description": "Code UUWA036: one-time, one-class upgrade. Book at least 24 hours ahead for a rental starting on or before Dec. 31, 2026; intermediate SUVs (group F) excluded; applied at pickup subject to availability.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "Free one-class upgrade",
+    "discount_label": "Free one-class car upgrade",
     "code": "UUWA036",
     "industry": "carrental",
     "starts_at": "2026-12-25",
@@ -860,7 +877,7 @@
     "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-avis-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/avis.com"
   },
   {
@@ -871,42 +888,42 @@
       "state": "NJ",
       "zip": "07054"
     },
-    "title": "Up to 10% off local rentals (AWD K348200)",
-    "description": "AWD number K348200 at checkout: up to 10% off local Avis rentals, no minimum length; valid on rentals starting on or before Dec. 31, 2026.",
+    "title": "25% off + 5% donated to Susan G. Komen (AWD A349300)",
+    "description": "AWD number A349300: 25% off (35% in October and December per source) and Avis donates 5% of rental cost. Participating locations; valid through Dec. 31, 2026.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 10,
-    "code": "K348200",
-    "industry": "carrental",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
-    "source_name": "Slickdeals",
-    "external_id": "slickdeals-avis-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
-    "logo_url": "https://logo.clearbit.com/avis.com"
-  },
-  {
-    "business": {
-      "name": "Avis",
-      "street": "6 Sylvan Way",
-      "city": "Parsippany",
-      "state": "NJ",
-      "zip": "07054"
-    },
-    "title": "35% off in December + Komen donation (AWD A349300)",
-    "description": "AWD number A349300: 25% off (35% in October and December), Avis donates to Susan G. Komen. Valid through Dec. 31, 2026 at participating locations.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 35,
+    "discount_value": 25,
     "code": "A349300",
     "industry": "carrental",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
     "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
     "source_name": "Slickdeals",
+    "external_id": "slickdeals-avis-02",
+    "fetched_at": "2026-12-25T15:48:02Z",
+    "logo_url": "https://logo.clearbit.com/avis.com"
+  },
+  {
+    "business": {
+      "name": "Avis",
+      "street": "6 Sylvan Way",
+      "city": "Parsippany",
+      "state": "NJ",
+      "zip": "07054"
+    },
+    "title": "Up to 35% off Pay Now rates + Make-A-Wish donation (AWD H749900)",
+    "description": "AWD number H749900: up to 35% off Pay Now rates and Avis donates 5% of rental cost. Participating locations; valid through Dec. 31, 2026.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 35,
+    "code": "H749900",
+    "industry": "carrental",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://daily.slickdeals.net/stores/avis-coupon-codes/",
+    "source_name": "Slickdeals",
     "external_id": "slickdeals-avis-03",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/avis.com"
   },
   {
@@ -918,7 +935,7 @@
       "zip": "06854"
     },
     "title": "25% off hotel stays over $400 (TTDISNEY25)",
-    "description": "Code TTDISNEY25: 25% off hotel stays over $400 through Dec. 31, 2026.",
+    "description": "Code TTDISNEY25: 25% off hotel stays over $400, through Dec. 31, 2026.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 25,
@@ -929,7 +946,7 @@
     "source_url": "https://daily.slickdeals.net/stores/priceline-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-priceline-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/priceline.com"
   },
   {
@@ -939,18 +956,18 @@
       "state": "CA",
       "zip": "91748"
     },
-    "title": "Up to 50% off select items",
-    "description": "Up to 50% off select items through Dec. 28. No code listed.",
+    "title": "Up to 50% off select sale items",
+    "description": "Up to 50% off select items through Dec. 28. No code listed. Get code on source page.",
     "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Up to 50% off select items",
+    "discount_type": "percent",
+    "discount_value": 50,
     "industry": "shop_other",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-28",
     "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-boxlunch-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/boxlunch.com"
   },
   {
@@ -960,39 +977,18 @@
       "state": "CA",
       "zip": "91748"
     },
-    "title": "$10 bonus card with $50 e-gift card",
-    "description": "$10 bonus card with any $50 e-gift card purchase through Dec. 26.",
+    "title": "$10 bonus card with $50 e-gift card purchase",
+    "description": "Get a $10 bonus card with any $50 e-gift card purchase through Dec. 26. Get code on source page.",
     "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "$10 bonus card with $50 e-gift card",
+    "discount_type": "amount",
+    "discount_value": 10,
     "industry": "shop_other",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-26",
     "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-boxlunch-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
-    "logo_url": "https://logo.clearbit.com/boxlunch.com"
-  },
-  {
-    "business": {
-      "name": "BoxLunch",
-      "city": "City of Industry",
-      "state": "CA",
-      "zip": "91748"
-    },
-    "title": "$10 Disney tote bag with qualifying purchase",
-    "description": "$10 Disney tote bag with qualifying purchases through Dec. 25, 2026 (ends today).",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "$10 Disney tote with qualifying purchase",
-    "industry": "shop_other",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-25",
-    "source_url": "https://daily.slickdeals.net/stores/boxlunch-coupon/",
-    "source_name": "Slickdeals",
-    "external_id": "slickdeals-boxlunch-03",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/boxlunch.com"
   },
   {
@@ -1000,17 +996,17 @@
       "name": "AirDoctor"
     },
     "title": "Up to $599 off select purifiers (Holiday Purifier Deals)",
-    "description": "Holiday Purifier Deals through Dec. 26, 2026. Applies automatically at checkout, no code required.",
+    "description": "Up to $599 off select air purifiers during Holiday Purifier Deals, through Dec. 26, 2026. Applies automatically, no code. Get code on source page.",
     "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Up to $599 off select air purifiers",
+    "discount_type": "amount",
+    "discount_value": 599,
     "industry": "furniture",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-26",
     "source_url": "https://daily.slickdeals.net/stores/airdoctor-discount-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-airdoctor-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/airdoctor.com"
   },
   {
@@ -1018,7 +1014,7 @@
       "name": "AirDoctor"
     },
     "title": "25% off premium air purifiers and filters",
-    "description": "Applies automatically at checkout, no code required. Get code on source page.",
+    "description": "25% off premium air purifiers and filters. Applies automatically at checkout, no code required. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 25,
@@ -1027,7 +1023,7 @@
     "source_url": "https://daily.slickdeals.net/stores/airdoctor-discount-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-airdoctor-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/airdoctor.com"
   },
   {
@@ -1046,7 +1042,7 @@
     "source_url": "https://daily.slickdeals.net/stores/dyson-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-dyson-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/dyson.com"
   },
   {
@@ -1054,7 +1050,7 @@
       "name": "LegalZoom"
     },
     "title": "20% off Pro and Premium estate plans (CART20)",
-    "description": "Code CART20: 20% off Pro and Premium estate plans through Dec. 31.",
+    "description": "Code CART20: 20% off Pro and Premium estate plans, through Dec. 31.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1065,7 +1061,7 @@
     "source_url": "https://daily.slickdeals.net/stores/legalzoom-promo-code/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-legalzoom-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/legalzoom.com"
   },
   {
@@ -1076,7 +1072,7 @@
       "zip": "27560"
     },
     "title": "Extra 20% off Lenovo Outlet tech (OUTLET20)",
-    "description": "Code OUTLET20: extra 20% off Lenovo Outlet tech through Dec. 31; one code per order.",
+    "description": "Code OUTLET20: extra 20% off Lenovo Outlet tech through Dec. 31. One code per order.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1087,15 +1083,34 @@
     "source_url": "https://daily.slickdeals.net/stores/lenovo-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-lenovo-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/lenovo.com"
   },
   {
     "business": {
       "name": "Paramount+"
     },
+    "title": "50% off first year of annual plan (SAVEANNUAL50)",
+    "description": "Code SAVEANNUAL50: 50% off first year of an annual plan (Premium $69.99, Essential $44.99), then renews at regular price. Source says it runs through the end of the year.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 50,
+    "code": "SAVEANNUAL50",
+    "industry": "entertain",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
+    "source_name": "Slickdeals",
+    "external_id": "slickdeals-paramount-01",
+    "fetched_at": "2026-12-25T15:48:02Z",
+    "logo_url": "https://logo.clearbit.com/paramountplus.com"
+  },
+  {
+    "business": {
+      "name": "Paramount+"
+    },
     "title": "50% off first year of annual plan (WINTER50)",
-    "description": "Code WINTER50: 50% off first year of an annual plan (Premium $69.99, Essential $44.99). Expires Dec. 31; renews at regular price.",
+    "description": "Code WINTER50: 50% off first year, same $69.99 Premium / $44.99 Essential pricing. Expires Dec. 31.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 50,
@@ -1105,54 +1120,16 @@
     "ends_at": "2026-12-31",
     "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
     "source_name": "Slickdeals",
-    "external_id": "slickdeals-paramount-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
-    "logo_url": "https://logo.clearbit.com/paramountplus.com"
-  },
-  {
-    "business": {
-      "name": "Paramount+"
-    },
-    "title": "50% off a year of Paramount+ (UEFA50)",
-    "description": "Code UEFA50: 50% off a year of Paramount+. Expires Dec. 31.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 50,
-    "code": "UEFA50",
-    "industry": "entertain",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
-    "source_name": "Slickdeals",
     "external_id": "slickdeals-paramount-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
-    "logo_url": "https://logo.clearbit.com/paramountplus.com"
-  },
-  {
-    "business": {
-      "name": "Paramount+"
-    },
-    "title": "50% off two months of Premium (SHO2MO)",
-    "description": "Code SHO2MO: 50% off two months of Premium, through Dec. 29.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 50,
-    "code": "SHO2MO",
-    "industry": "entertain",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-29",
-    "source_url": "https://daily.slickdeals.net/stores/paramount-coupon-codes/",
-    "source_name": "Slickdeals",
-    "external_id": "slickdeals-paramount-03",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/paramountplus.com"
   },
   {
     "business": {
       "name": "Pura"
     },
-    "title": "20% off Pura Home Plus diffuser (SD20)",
-    "description": "Code SD20: 20% off the Pura Home Plus smart diffuser only; valid through Dec. 31, 2026.",
+    "title": "20% off Pura Home Plus smart diffuser (SD20)",
+    "description": "Code SD20: 20% off the Home Plus diffuser only (retails $79.99), valid through Dec. 31, 2026.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1163,7 +1140,7 @@
     "source_url": "https://daily.slickdeals.net/stores/pura-coupon-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-pura-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/pura.com"
   },
   {
@@ -1171,45 +1148,85 @@
       "name": "Visible"
     },
     "title": "$6 off monthly bill (HOLIDAYHACK)",
-    "description": "Code HOLIDAYHACK: $6 off monthly Visible bill. Page states through Dec. 31 in one place and Jan. 1 in another; end date left blank. One promo code per account.",
+    "description": "Code HOLIDAYHACK: $6 off monthly Visible bill. One promo code per account. Source states through Dec. 31 (elsewhere on page Jan. 1); earliest date used.",
     "availability": "Online",
     "discount_type": "amount",
     "discount_value": 6,
     "code": "HOLIDAYHACK",
     "industry": "telecom",
     "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
     "source_url": "https://daily.slickdeals.net/stores/visible-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-visible-01",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/visible.com"
   },
   {
     "business": {
       "name": "Visible"
     },
-    "title": "2 months free 5G Home Internet with router purchase",
-    "description": "Existing Visible mobile members get two months of 5G Home Internet free when buying the $100 Wi-Fi router; then $30/month. Select areas.",
+    "title": "2 free months of 5G Home Internet with router purchase",
+    "description": "Existing Visible mobile members get two months of 5G Home Internet free when buying the Wi-Fi router for $100; then $30/month. Select areas.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "2 months free 5G Home Internet with router",
+    "discount_label": "2 months free 5G Home Internet with $100 router",
     "industry": "telecom",
     "starts_at": "2026-12-25",
     "source_url": "https://daily.slickdeals.net/stores/visible-promo-codes/",
     "source_name": "Slickdeals",
     "external_id": "slickdeals-visible-02",
-    "fetched_at": "2026-12-25T10:47:51Z",
+    "fetched_at": "2026-12-25T15:48:02Z",
     "logo_url": "https://logo.clearbit.com/visible.com"
   },
   {
     "business": {
+      "name": "Barceló"
+    },
+    "title": "Extra 10% off hotel bookings (A25US10)",
+    "description": "Code A25US10: an extra 10% off hotel bookings, through Dec. 31.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "code": "A25US10",
+    "industry": "hotel",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
+    "source_name": "Slickdeals",
+    "external_id": "slickdeals-barcelo-01",
+    "fetched_at": "2026-12-25T15:48:02Z",
+    "logo_url": "https://logo.clearbit.com/barcelo.com"
+  },
+  {
+    "business": {
+      "name": "Barceló"
+    },
+    "title": "10% off city hotel reservations (URB10)",
+    "description": "Code URB10: 10% off city hotel reservations, through Dec. 31.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "code": "URB10",
+    "industry": "hotel",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://daily.slickdeals.net/stores/barcelo-discount-codes/",
+    "source_name": "Slickdeals",
+    "external_id": "slickdeals-barcelo-02",
+    "fetched_at": "2026-12-25T15:48:02Z",
+    "logo_url": "https://logo.clearbit.com/barcelo.com"
+  },
+  {
+    "business": {
       "name": "Walgreens",
+      "street": "200 Wilmot Road",
       "city": "Deerfield",
       "state": "IL",
       "zip": "60015"
     },
     "title": "Extra 20% off $50+ sitewide",
-    "description": "Eligible items sitewide on Walgreens.com; $50 minimum; excludes clearance, photo orders, alcohol, dairy, refrigerated/frozen food, contact lenses, pharmacy, taxes and shipping; 1 use per order, 3 per account.",
+    "description": "Eligible items on Walgreens.com, $50 minimum. Excludes clearance, photo, alcohol, dairy, refrigerated/frozen food, contact lenses, pharmacy, taxes, shipping. 1 use per order, 3 per account.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1220,40 +1237,126 @@
     "source_url": "https://tickedcodes.com/coupons/walgreens/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-walgreens-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
       "name": "Walgreens",
+      "street": "200 Wilmot Road",
       "city": "Deerfield",
       "state": "IL",
       "zip": "60015"
     },
-    "title": "Extra 20% off sitewide for new customers",
-    "description": "First online order, $25 minimum; 1 use per order, 1 per account.",
+    "title": "30% off contact lenses",
+    "description": "Contact lenses, Ship to Home orders, valid prescription required. Excludes solutions, accessories, taxes. 1 use per order, 1 per account.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 20,
-    "code": "WELCOME20",
-    "industry": "pharm",
+    "discount_value": 30,
+    "code": "DEAL30",
+    "industry": "eye",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-08-31",
+    "ends_at": "2026-12-31",
     "source_url": "https://tickedcodes.com/coupons/walgreens/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-walgreens-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/walgreens.com"
   },
   {
     "business": {
+      "name": "Walgreens",
+      "street": "200 Wilmot Road",
+      "city": "Deerfield",
+      "state": "IL",
+      "zip": "60015"
+    },
+    "title": "25% off regular-price FSA-eligible items",
+    "description": "Regular-priced FSA-eligible products on Walgreens.com. Excludes items already on promotion, taxes, shipping, bulk, back-ordered/out-of-stock items. Can't combine with other codes.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 25,
+    "code": "FSA25",
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "ends_at": "2027-01-02",
+    "source_url": "https://tickedcodes.com/coupons/walgreens/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-walgreens-03",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/walgreens.com"
+  },
+  {
+    "business": {
+      "name": "iHerb",
+      "city": "Irvine",
+      "state": "CA"
+    },
+    "title": "20% off select Nutricost supplements",
+    "description": "Select Nutricost supplements. Restrictions apply; ends 12/31/26 11:59 PM PT.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "code": "DEC26NC",
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://tickedcodes.com/coupons/iherb/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-iherb-01",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/iherb.com"
+  },
+  {
+    "business": {
+      "name": "iHerb",
+      "city": "Irvine",
+      "state": "CA"
+    },
+    "title": "10% off orders over $80",
+    "description": "Orders over $80, maximum discount $100; other limitations apply.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "code": "GOLDUS",
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "source_url": "https://tickedcodes.com/coupons/iherb/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-iherb-02",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/iherb.com"
+  },
+  {
+    "business": {
+      "name": "iHerb",
+      "city": "Irvine",
+      "state": "CA"
+    },
+    "title": "20% off your first order",
+    "description": "First iHerb order only. Exclusions apply; can't be combined with other offers; limited time.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 20,
+    "code": "NEW20",
+    "industry": "pharm",
+    "starts_at": "2026-12-25",
+    "source_url": "https://tickedcodes.com/coupons/iherb/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-iherb-03",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/iherb.com"
+  },
+  {
+    "business": {
       "name": "AutoZone",
+      "street": "123 South Front Street",
       "city": "Memphis",
       "state": "TN",
       "zip": "38103"
     },
     "title": "20% off orders over $100 + free next-day delivery",
-    "description": "Eligible Ship-To-Home items only; $100 minimum.",
+    "description": "Eligible Ship-To-Home items only; $100 minimum; includes free next-day delivery on eligible items.",
     "availability": "Online",
     "discount_type": "percent",
     "discount_value": 20,
@@ -1263,144 +1366,70 @@
     "source_url": "https://tickedcodes.com/coupons/autozone/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-autozone-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/autozone.com"
   },
   {
     "business": {
       "name": "AutoZone",
+      "street": "123 South Front Street",
       "city": "Memphis",
       "state": "TN",
       "zip": "38103"
     },
-    "title": "Free Duralast brake pads when you buy 2 Duralast brake rotors",
+    "title": "Free Duralast Gold brake pads when you buy 2 Duralast Gold brake rotors",
     "description": "Add items to cart to see deal; no code needed.",
     "availability": "Online",
     "discount_type": "text",
     "discount_label": "Free brake pads with 2 rotors",
-    "industry": "tire",
+    "industry": "auto_other",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-28",
     "source_url": "https://tickedcodes.com/coupons/autozone/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-autozone-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/autozone.com"
   },
   {
     "business": {
       "name": "Advance Auto Parts",
       "city": "Raleigh",
-      "state": "NC",
-      "zip": "27609"
+      "state": "NC"
     },
-    "title": "10% off, or 20% off $100+",
-    "description": "10% off with no minimum, 20% off $100+; online orders sitewide; exclusions apply; online only.",
+    "title": "10% off with no minimum, 20% off $100+",
+    "description": "Online orders sitewide; online only; exclusions apply (see site terms).",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 10,
+    "discount_value": 20,
     "code": "WINTER10",
     "industry": "auto_other",
     "starts_at": "2026-12-25",
     "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-advanceautoparts-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   },
   {
     "business": {
-      "name": "Sephora"
+      "name": "Advance Auto Parts",
+      "city": "Raleigh",
+      "state": "NC"
     },
-    "title": "25% off your first purchase with a new Sephora credit card",
-    "description": "When you open and use the card; exclusions apply. Get code on source page.",
-    "availability": "Online and in store",
-    "discount_type": "percent",
-    "discount_value": 25,
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://tickedcodes.com/coupons/sephora/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-sephora-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/sephora.com"
-  },
-  {
-    "business": {
-      "name": "Ulta Beauty",
-      "city": "Bolingbrook",
-      "state": "IL",
-      "zip": "60440"
-    },
-    "title": "40% off Glo24K entire brand",
-    "description": "Online only. Get code on source page.",
+    "title": "Save up to 80% on clearance items",
+    "description": "While supplies last. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 40,
-    "industry": "cosmetic",
+    "discount_value": 80,
+    "industry": "auto_other",
     "starts_at": "2026-12-25",
-    "ends_at": "2026-12-26",
-    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
+    "ends_at": "2027-01-03",
+    "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-ultabeauty-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/ulta.com"
-  },
-  {
-    "business": {
-      "name": "Ulta Beauty",
-      "city": "Bolingbrook",
-      "state": "IL",
-      "zip": "60440"
-    },
-    "title": "Free same-day delivery on $35+ orders",
-    "description": "Online only.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Free same-day delivery on $35+",
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "ends_at": "2026-12-31",
-    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-ultabeauty-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/ulta.com"
-  },
-  {
-    "business": {
-      "name": "Clinique"
-    },
-    "title": "Free shipping + 15% off one online order",
-    "description": "New Clinique+ Rewards members (free to join); U.S. residents only; exclusions may apply.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Free shipping + 15% off first online order",
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/clinique/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-clinique-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/clinique.com"
-  },
-  {
-    "business": {
-      "name": "Bath & Body Works"
-    },
-    "title": "Winter Sale: 50% off select items",
-    "description": "Online only; limited time. Get code on source page.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 50,
-    "industry": "cosmetic",
-    "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/bath-and-body-works/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-bathbodyworks-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/bathandbodyworks.com"
+    "external_id": "tickedcodes-advanceautoparts-02",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   },
   {
     "business": {
@@ -1408,18 +1437,18 @@
       "city": "Plantation",
       "state": "FL"
     },
-    "title": "New customers: free eGift Card with $49+ order",
-    "description": "New customers; enter code WELCOME with $49+ in eligible items; product pages say $25 eGift Card, code terms say $20; limit 1 per order and 1 order per customer; brand exclusions apply; while supplies last.",
+    "title": "New customers: free eGift Card with your $49+ order",
+    "description": "New customers; enter code WELCOME with $49+ in eligible items; product pages say $25 eGift Card, code terms say $20; limit 1 per order/customer; brand exclusions; while supplies last.",
     "availability": "Online",
     "discount_type": "text",
-    "discount_label": "Free eGift Card with $49+ first order",
+    "discount_label": "Free eGift Card with $49+ order",
     "code": "WELCOME",
     "industry": "pet",
     "starts_at": "2026-12-25",
     "source_url": "https://tickedcodes.com/coupons/chewy/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-chewy-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
@@ -1438,68 +1467,157 @@
     "source_url": "https://tickedcodes.com/coupons/chewy/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-chewy-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
-      "name": "iHerb"
+      "name": "Chewy",
+      "city": "Plantation",
+      "state": "FL"
     },
-    "title": "20% off your first order",
-    "description": "Your first iHerb order; exclusions apply; can't be combined with other offers; limited time.",
+    "title": "Limited time: 50% off Frisco holiday toys",
+    "description": "Select Frisco holiday toys; no code needed. Get code on source page.",
     "availability": "Online",
     "discount_type": "percent",
-    "discount_value": 20,
-    "code": "NEW20",
-    "industry": "pharm",
+    "discount_value": 50,
+    "industry": "pet",
     "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/iherb/",
+    "source_url": "https://tickedcodes.com/coupons/chewy/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-iherb-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/iherb.com"
+    "external_id": "tickedcodes-chewy-03",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/chewy.com"
   },
   {
     "business": {
-      "name": "iHerb"
+      "name": "Sephora",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94105"
     },
-    "title": "20% off select Nutricost supplements",
-    "description": "Select Nutricost supplements; restrictions apply; ends 12/31/26 at 11:59 PM PT.",
-    "availability": "Online",
+    "title": "25% off your first purchase with a new Sephora credit card",
+    "description": "When you open and use the card; exclusions apply. Get code on source page.",
+    "availability": "Online & in store",
     "discount_type": "percent",
-    "discount_value": 20,
-    "code": "DEC26NC",
-    "industry": "pharm",
+    "discount_value": 25,
+    "industry": "cosmetic",
     "starts_at": "2026-12-25",
     "ends_at": "2026-12-31",
-    "source_url": "https://tickedcodes.com/coupons/iherb/",
+    "source_url": "https://tickedcodes.com/coupons/sephora/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-iherb-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/iherb.com"
+    "external_id": "tickedcodes-sephora-01",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
     "business": {
-      "name": "CheapOair"
+      "name": "Sephora",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94105"
     },
-    "title": "Up to $60 off flight service fees",
-    "description": "$12 per traveler for 1-5 travelers, $60 maximum; applies to service fees only.",
-    "availability": "Online",
-    "discount_type": "amount",
-    "discount_value": 12,
-    "code": "SAVE60",
-    "industry": "flight",
+    "title": "Buy 3, get 1 free on select Sephora Collection face sheet masks",
+    "description": "In store and online; exclusions apply.",
+    "availability": "Online & in store",
+    "discount_type": "text",
+    "discount_label": "Buy 3 get 1 free face sheet masks",
+    "industry": "cosmetic",
     "starts_at": "2026-12-25",
-    "ends_at": "2027-01-03",
-    "source_url": "https://tickedcodes.com/coupons/cheapoair/",
+    "ends_at": "2027-12-31",
+    "source_url": "https://tickedcodes.com/coupons/sephora/",
     "source_name": "TickedCodes",
-    "external_id": "tickedcodes-cheapoair-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/cheapoair.com"
+    "external_id": "tickedcodes-sephora-02",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/sephora.com"
   },
   {
     "business": {
-      "name": "Expedia"
+      "name": "Ulta Beauty",
+      "street": "1000 Remington Blvd",
+      "city": "Bolingbrook",
+      "state": "IL",
+      "zip": "60440"
+    },
+    "title": "40% off Glo24K entire brand",
+    "description": "Online only. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 40,
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-26",
+    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-ultabeauty-01",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/ulta.com"
+  },
+  {
+    "business": {
+      "name": "Ulta Beauty",
+      "street": "1000 Remington Blvd",
+      "city": "Bolingbrook",
+      "state": "IL",
+      "zip": "60440"
+    },
+    "title": "Free same-day delivery on $35+ orders",
+    "description": "Online only.",
+    "availability": "Online",
+    "discount_type": "text",
+    "discount_label": "Free same-day delivery on $35+",
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "ends_at": "2026-12-31",
+    "source_url": "https://tickedcodes.com/coupons/ulta-beauty/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-ultabeauty-02",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/ulta.com"
+  },
+  {
+    "business": {
+      "name": "Clinique",
+      "city": "New York",
+      "state": "NY"
+    },
+    "title": "Free shipping + 15% off one online order",
+    "description": "New Clinique+ Rewards members (free to join); U.S. residents only; exclusions may apply. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 15,
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "source_url": "https://tickedcodes.com/coupons/clinique/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-clinique-01",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/clinique.com"
+  },
+  {
+    "business": {
+      "name": "Scentbird",
+      "city": "New York",
+      "state": "NY"
+    },
+    "title": "First month 50% off: $8.97 (reg. $17.95) plus a free case",
+    "description": "New subscribers; then $17.95 each month; no fixed end date; skip or cancel anytime. Get code on source page.",
+    "availability": "Online",
+    "discount_type": "percent",
+    "discount_value": 50,
+    "industry": "cosmetic",
+    "starts_at": "2026-12-25",
+    "source_url": "https://tickedcodes.com/coupons/scentbird/",
+    "source_name": "TickedCodes",
+    "external_id": "tickedcodes-scentbird-01",
+    "fetched_at": "2026-12-25T15:47:35Z",
+    "logo_url": "https://logo.clearbit.com/scentbird.com"
+  },
+  {
+    "business": {
+      "name": "Expedia",
+      "city": "Seattle",
+      "state": "WA"
     },
     "title": "Up to 20% off select hotels",
     "description": "Book in the Expedia app; logged-in app users; blackout periods and minimum stays may apply. Get code on source page.",
@@ -1511,80 +1629,7 @@
     "source_url": "https://tickedcodes.com/coupons/expedia/",
     "source_name": "TickedCodes",
     "external_id": "tickedcodes-expedia-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
+    "fetched_at": "2026-12-25T15:47:35Z",
     "logo_url": "https://logo.clearbit.com/expedia.com"
-  },
-  {
-    "business": {
-      "name": "DiscoverCars"
-    },
-    "title": "Save up to 70% on car rentals",
-    "description": "Prices vary by location and dates; no code needed. Get code on source page.",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 70,
-    "industry": "carrental",
-    "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/discovercars/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-discovercars-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/discovercars.com"
-  },
-  {
-    "business": {
-      "name": "HelloFresh"
-    },
-    "title": "Free Breakfast for Life + 10 free meals",
-    "description": "New customers with qualifying auto-renewing subscription; 10 free meals based on first box of 4-person, 5-recipe plan; Free for Life is one free item per box while subscription stays active; not valid on premiums, upgrades, add-ons, taxes or shipping.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Free breakfast for life + 10 free meals",
-    "industry": "homefood",
-    "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/hellofresh/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-hellofresh-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/hellofresh.com"
-  },
-  {
-    "business": {
-      "name": "Hungryroot"
-    },
-    "title": "40% off your first Hungryroot order",
-    "description": "First order only; shown on Hungryroot's own creator page (try.hungryroot.com).",
-    "availability": "Online",
-    "discount_type": "percent",
-    "discount_value": 40,
-    "code": "CREATORCODE40",
-    "industry": "homefood",
-    "starts_at": "2026-12-25",
-    "source_url": "https://tickedcodes.com/coupons/hungryroot/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-hungryroot-01",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/hungryroot.com"
-  },
-  {
-    "business": {
-      "name": "Advance Auto Parts",
-      "city": "Raleigh",
-      "state": "NC",
-      "zip": "27609"
-    },
-    "title": "Free Carquest brake pads when you buy 2 Carquest rotors",
-    "description": "Add items to cart to see sale price.",
-    "availability": "Online",
-    "discount_type": "text",
-    "discount_label": "Free brake pads with 2 rotors",
-    "industry": "tire",
-    "starts_at": "2026-12-25",
-    "ends_at": "2027-01-03",
-    "source_url": "https://tickedcodes.com/coupons/advance-auto-parts/",
-    "source_name": "TickedCodes",
-    "external_id": "tickedcodes-advanceautoparts-02",
-    "fetched_at": "2026-12-25T10:48:35Z",
-    "logo_url": "https://logo.clearbit.com/advanceautoparts.com"
   }
 ]
