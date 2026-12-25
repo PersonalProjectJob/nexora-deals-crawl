@@ -1,14 +1,14 @@
 {
   "source_name": "Groupon Coupons",
   "source_key": "groupon",
-  "crawled_at": "2026-12-25T16:45:27Z",
+  "crawled_at": "2026-12-25T21:45:21Z",
   "kept": [],
   "skipped": [
     {
       "brand": "",
-      "title": "WHOLE SOURCE",
+      "title": "whole source",
       "url": "https://www.groupon.com/coupons/",
-      "reason": "HTTP 403 https://www.groupon.com/coupons/ - blocked, not retried or bypassed"
+      "reason": "HTTP 403 (bot protection) - source skipped, not bypassed"
     }
   ]
 }
