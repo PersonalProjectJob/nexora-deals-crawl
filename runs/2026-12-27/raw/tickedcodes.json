@@ -1,7 +1,7 @@
 {
   "source_name": "TickedCodes",
   "source_key": "tickedcodes",
-  "crawled_at": "2026-12-27T00:47:58Z",
+  "crawled_at": "2026-12-27T05:47:08Z",
   "kept": [
     {
       "brand": "Walgreens",
@@ -424,10 +424,10 @@
       "reason": "Eligibility-restricted, no concrete discount"
     },
     {
-      "brand": "HelloFresh, Scentbird, Clinique",
-      "title": "Brand pages fetched, no rows used",
-      "url": "https://tickedcodes.com/",
-      "reason": "Target of 20 rows reached from other brands; not evaluated in detail"
+      "brand": "Ulta Beauty",
+      "title": "MAGIC code (history list only)",
+      "url": "https://tickedcodes.com/coupons/ulta-beauty/",
+      "reason": "Only in code history, not in a working-code card; page says no working code"
     }
   ]
 }
